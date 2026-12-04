@@ -31,6 +31,8 @@ jobs:
       pages: write
       id-token: write
     runs-on: ubuntu-latest
+    env:
+      PAGES_ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -84,5 +86,25 @@ jobs:
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:
           path: _site
+          # A re-run must not pick up a prior attempt's artifact.
+          name: ${{ env.PAGES_ARTIFACT_NAME }}
+      - name: Wait for the Pages artifact to be visible
+        timeout-minutes: 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          endpoint="repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts"
+          for try in {1..12}; do
+            if count="$(timeout 8s gh api --method GET "$endpoint" -f "name=$PAGES_ARTIFACT_NAME" --jq '.artifacts | map(select(.expired == false)) | length')" && [[ "$count" == "1" ]]; then
+              echo "Pages artifact $PAGES_ARTIFACT_NAME is ready"
+              exit 0
+            fi
+            echo "Pages artifact not ready (attempt $try/12)"
+            if [[ "$try" != "12" ]]; then sleep 5; fi
+          done
+          echo "::error::Pages artifact $PAGES_ARTIFACT_NAME did not become visible in GitHub Actions"
+          exit 1
       - id: deployment
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}
