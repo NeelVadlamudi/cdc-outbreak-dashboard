@@ -2,13 +2,28 @@
 
 Public respiratory surveillance with a visible path from each answer back to its data.
 
-[Live site](https://neelvadlamudi.github.io/cdc-outbreak-dashboard/) · [Data sources](docs/DATA_SOURCES.md) · [Portfolio](https://neelvadlamudi.github.io/neelresume/)
+[Try Ask](https://neelvadlamudi.github.io/cdc-outbreak-dashboard/app/ask/) · [Live dashboard](https://neelvadlamudi.github.io/cdc-outbreak-dashboard/) · [Release checklist](docs/RELEASE_READINESS.md) · [Data sources](docs/DATA_SOURCES.md)
+
+## 90-second walkthrough
+
+1. **0:00–0:25 · Get a number.** Open Ask and choose **Try an instant example**. Find the positivity figure, source table, and CDC reporting week. The example is a published snapshot, not an AI answer or a call to the backend.
+2. **0:25–0:55 · Check the live route.** Choose **Ask this question live**. Open the tool details in the response to check which table and reporting week it used. Free hosting can delay the first answer; the snapshot remains usable if the API is unavailable.
+3. **0:55–1:30 · Check how it ships.** Compare the [public run status](https://neelvadlamudi.github.io/cdc-outbreak-dashboard/data/status.json) with the reporting week. Read the [release evidence](docs/RELEASE_READINESS.md) to see why a grounded answer is not necessarily a correct answer.
+
+```mermaid
+flowchart LR
+    A["Public CDC datasets"] --> B["Ingestion and DuckDB"]
+    B --> C["GitHub Pages: static dashboard and example"]
+    B --> D["FastAPI: live Ask tools"]
+    D --> E["Answer with source provenance"]
+    F["Frozen eval snapshot and 60 questions"] --> G["Answer-quality release gate"]
+```
 
 ## What is published
 
 The dashboard brings together public COVID-19, influenza and RSV surveillance tables. A tool-calling assistant can answer questions from those tables and show its source weeks and tool results. The project is for research, education and situational awareness—not clinical decisions or official CDC guidance.
 
-The site checked on **November 9, 2026** reported current surveillance tables through **October 31, 2026**. A recent pipeline run and a recent observation are different things: the former says the refresh ran; the latter says how current the source records are. Check the published [run status](https://neelvadlamudi.github.io/cdc-outbreak-dashboard/data/status.json), [dashboard payload](https://neelvadlamudi.github.io/cdc-outbreak-dashboard/data/dashboard.json) and API health response separately.
+The build time tells you when the pipeline published; the source reporting week tells you which observations the dashboard shows. Check the published [run status](https://neelvadlamudi.github.io/cdc-outbreak-dashboard/data/status.json), [dashboard payload](https://neelvadlamudi.github.io/cdc-outbreak-dashboard/data/dashboard.json) and API health response separately.
 
 The main outlook is **last-week persistence**. The published [backtests](https://neelvadlamudi.github.io/cdc-outbreak-dashboard/data/backtest.json) report that the experimental LSTM and XGBoost models did not beat it on the evaluated series. The product keeps the baseline in front rather than presenting a more complicated model as an improvement by default.
 
@@ -18,7 +33,7 @@ CDC open data → ingestion and cleaning → DuckDB → FastAPI → React dashbo
 
 The ingestion layer handles surveillance tables independently so one source failure need not discard the others. Supplementary sources carry their own provenance. The API serves query results; model training is not part of a forecast read request.
 
-The charts and tables are static files on Pages, refreshed each night, so they load without the API. Only Ask a question and the surge simulator call a separate API service, which can take up to a minute to wake on free hosting.
+The charts and tables are static files on Pages, refreshed each night, so they load without the API. Only live Ask and the surge simulator call a separate API service, which can take up to a minute to wake on free hosting.
 
 ## Answer checking is measured, not assumed
 
@@ -26,7 +41,7 @@ The charts and tables are static files on Pages, refreshed each night, so they l
 
 The frozen **60-question** evaluation uses `evals/snapshot.duckdb`. It is separate from the live surveillance database so results can be compared on the same inputs. A historical evaluation score should always name its run, model and data snapshot. This README does not present an old score as current performance.
 
-The [grounding gate](scripts/check_grounding_gate.py) can compare a supplied evaluation artifact with the baseline. It skips when no artifact is supplied, so ordinary green CI alone does not establish current answer quality. See the [evaluation card](evals/HF_CARD.md) and [system boundaries](docs/BOUNDARIES.md).
+The [answer-quality gate](scripts/check_grounding_gate.py) checks numeric accuracy, tool choice, correct refusals, false refusals and grounding against a comparable baseline. Ordinary CI can skip if no result is supplied; a release check uses `--require-artifact` and cannot skip. See the [evaluation card](evals/HF_CARD.md) and [system boundaries](docs/BOUNDARIES.md).
 
 ## Live data and evaluation data stay separate
 

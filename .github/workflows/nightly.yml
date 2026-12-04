@@ -34,7 +34,8 @@ jobs:
       - name: Install
         run: |
           pip install torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -r requirements.txt
+          # Match CI while FastAPI uses the pre-1.46 OpenTelemetry logging API.
+          pip install -r requirements.txt 'opentelemetry-api<1.46'
 
       - id: start
         run: echo "at=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_OUTPUT"
@@ -133,6 +134,21 @@ jobs:
           f=$(ls -t evals/results/"$EVAL_MODEL"_*.json | head -1)
           echo "result=$f" >> "$GITHUB_OUTPUT"
           python scripts/publish_eval.py "$f"
+
+      - name: Check release answer quality
+        if: steps.eval.outcome == 'success'
+        # A model-quality failure must not prevent fresh public data from publishing.
+        # The release checklist requires a passing gate before tagging.
+        continue-on-error: true
+        env:
+          EVAL_RESULT_PATH: ${{ steps.eval.outputs.result }}
+        run: |
+          if python scripts/check_grounding_gate.py --require-artifact; then
+            echo "Ask answer-quality gate passed." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Ask answer-quality gate failed. Do not tag an Ask release from this run." >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
 
       - id: status
         name: Write status.json

@@ -35,7 +35,7 @@ Frozen, SQL-backed evaluation set for the grounded Ask agent in
 |------|------|
 | [`questions.yaml`](questions.yaml) | 60 questions (`cdc-q60-v1`): 36 numeric, 12 multi-tool, 12 refusal |
 | [`snapshot.duckdb`](snapshot.duckdb) | Frozen CDC window for reproducible gold SQL |
-| [`baseline.json`](baseline.json) | Nightly score floor for CI grounding gate |
+| [`baseline.json`](baseline.json) | Reference for the Ask answer-quality release gate |
 | Nightly `results/*.json` | Model-dated scorecards (Pages publishes a subset) |
 
 ## Scoring
