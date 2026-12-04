@@ -26,10 +26,8 @@ jobs:
         run: ruff check .
       - name: Test
         run: make test
-      - name: Grounding gate (when eval artifacts present)
-        # Uses the same >5pt drop rule as nightly alerts. Skips when no matching
-        # evals/results/*.json is in the tree (typical PR). Set EVAL_RESULT_PATH
-        # to force a specific artifact. Do not invent a nightly eval here.
+      - name: Ask answer-quality gate (when an artifact is supplied)
+        # Ordinary PR CI may skip without an artifact; release verification may not.
         run: python scripts/check_grounding_gate.py
 
   frontend:

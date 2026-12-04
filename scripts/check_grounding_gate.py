@@ -1,12 +1,8 @@
 #!/usr/bin/env python3
-"""CI gate: fail when grounded_answers drops > DROP_POINTS vs evals/baseline.json.
+"""Check a comparable Ask evaluation against the release baseline.
 
-Only runs when an explicit artifact is provided (EVAL_RESULT_PATH, --eval-result,
-or evals/ci_eval_result.json). Does not scan evals/results/ — those include
-historical regressions and would fail every PR until the next clean nightly.
-
-Wire a clean run by copying its JSON to evals/ci_eval_result.json or setting
-EVAL_RESULT_PATH in CI. Without an artifact, exits 0 (skip).
+Ordinary CI may skip when no artifact is supplied. An explicit artifact or
+--require-artifact makes missing, malformed, or incomparable evidence fail.
 """
 
 from __future__ import annotations
@@ -20,15 +16,59 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from scripts.nightly_status import DROP_POINTS, score_drops  # noqa: E402
+from scripts.nightly_status import (  # noqa: E402
+    DROP_POINTS,
+    HIGHER_IS_BETTER,
+    LOWER_IS_BETTER,
+    score_drops,
+)
 
 DEFAULT_CI_ARTIFACT = ROOT / "evals" / "ci_eval_result.json"
+METRICS = (*HIGHER_IS_BETTER, *LOWER_IS_BETTER)
 
 
-def load(path: Path | None) -> dict | None:
-    if not path or not path.is_file():
-        return None
-    return json.loads(path.read_text())
+def load(path: Path, label: str) -> dict:
+    result = json.loads(path.read_text())
+    if not isinstance(result, dict):
+        raise ValueError(f"{label}: expected a JSON object")
+    return result
+
+
+def checked_summary(document: dict, label: str) -> dict:
+    summary = document.get("summary")
+    if not isinstance(summary, dict):
+        raise ValueError(f"{label}: missing summary")
+    if not isinstance(document.get("model"), str) or not document["model"].strip():
+        raise ValueError(f"{label}: missing model")
+    if not isinstance(summary.get("question_set"), str) or not summary["question_set"].strip():
+        raise ValueError(f"{label}: missing question_set")
+    if type(summary.get("questions")) is not int or summary["questions"] <= 0:
+        raise ValueError(f"{label}: invalid question count")
+    for metric in METRICS:
+        value = summary.get(metric)
+        if type(value) not in (int, float) or not 0 <= value <= 100:
+            raise ValueError(f"{label}: {metric} must be a percentage from 0 to 100")
+    return summary
+
+
+def compare(result: dict, baseline: dict) -> dict:
+    observed = checked_summary(result, "evaluation")
+    reference = checked_summary(baseline, "baseline")
+    if result["model"] != baseline["model"]:
+        raise ValueError("model mismatch; use a reviewed baseline for this model")
+    for key in ("question_set", "questions"):
+        if observed[key] != reference[key]:
+            raise ValueError(f"{key} mismatch; rerun the complete baseline suite")
+    return {
+        "model": result["model"],
+        "question_set": observed["question_set"],
+        "questions": observed["questions"],
+        "evaluation_date": result.get("date"),
+        "baseline_date": baseline.get("date"),
+        "max_regression_points": DROP_POINTS,
+        "metrics": {key: {"value": observed[key], "baseline": reference[key]} for key in METRICS},
+        "drops": score_drops(observed, reference),
+    }
 
 
 def resolve_artifact(explicit: Path | None) -> Path | None:
@@ -37,50 +77,36 @@ def resolve_artifact(explicit: Path | None) -> Path | None:
     env = os.environ.get("EVAL_RESULT_PATH")
     if env:
         return Path(env)
-    if DEFAULT_CI_ARTIFACT.is_file():
-        return DEFAULT_CI_ARTIFACT
-    return None
+    return DEFAULT_CI_ARTIFACT if DEFAULT_CI_ARTIFACT.exists() else None
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--baseline", type=Path, default=ROOT / "evals" / "baseline.json")
-    ap.add_argument("--eval-result", type=Path, default=None)
-    ap.add_argument("--require-artifact", action="store_true",
-                    help="Fail if no eval artifact is found (default: skip).")
-    args = ap.parse_args()
-
-    baseline = load(args.baseline)
-    if not baseline:
-        print("no baseline.json; skipping grounding gate")
-        return 0
-
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--baseline", type=Path, default=ROOT / "evals" / "baseline.json")
+    parser.add_argument("--eval-result", type=Path)
+    parser.add_argument("--require-artifact", action="store_true", help="Fail when no eval artifact is supplied.")
+    args = parser.parse_args()
     result_path = resolve_artifact(args.eval_result)
-    result = load(result_path)
-    if not result:
-        print("no CI eval artifact (EVAL_RESULT_PATH / evals/ci_eval_result.json); skipping")
-        return 1 if args.require_artifact else 0
-
-    summary = result.get("summary") or {}
-    qset = (baseline.get("summary") or {}).get("question_set")
-    if qset and summary.get("question_set") != qset:
-        print(f"question_set mismatch ({summary.get('question_set')} vs {qset}); skipping")
+    if result_path is None and not args.require_artifact:
+        print("SKIP: no Ask evaluation artifact supplied; no release-quality result")
         return 0
-
-    drops = score_drops(summary, baseline["summary"], points=DROP_POINTS,
-                        higher=["grounded_answers"], lower=[])
-    print(json.dumps({
-        "artifact": str(result_path),
-        "grounded_answers": summary.get("grounded_answers"),
-        "baseline": baseline["summary"].get("grounded_answers"),
-        "drops": drops,
-    }))
-    if drops:
-        for d in drops:
-            print(f"FAIL: grounded_answers {d['value']} vs baseline {d['baseline']} ({d['change']:+} pts)",
-                  file=sys.stderr)
+    try:
+        if result_path is None:
+            raise ValueError("no Ask evaluation artifact supplied")
+        report = compare(load(result_path, "evaluation"), load(args.baseline, "baseline"))
+    except (OSError, ValueError) as error:
+        print(f"FAIL: {error}", file=sys.stderr)
         return 1
-    print("grounding gate ok")
+
+    print(json.dumps({"artifact": str(result_path), **report}))
+    for drop in report["drops"]:
+        print(
+            f"FAIL: {drop['metric']} {drop['value']} vs baseline {drop['baseline']} ({drop['change']:+} pts)",
+            file=sys.stderr,
+        )
+    if report["drops"]:
+        return 1
+    print("Ask answer-quality gate passed")
     return 0
 
 
