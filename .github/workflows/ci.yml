@@ -20,7 +20,8 @@ jobs:
       - name: Install
         run: |
           pip install torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -r requirements.txt
+          # FastAPI 0.165.1 uses the pre-1.46 OpenTelemetry get_logger signature.
+          pip install -r requirements.txt 'opentelemetry-api<1.46'
       - name: Lint
         run: ruff check .
       - name: Test
@@ -62,7 +63,7 @@ jobs:
           python-version: "3.11"
           cache: pip
       - name: Install local static test backend
-        run: pip install -r requirements-render.txt pytest
+        run: pip install -r requirements-render.txt pytest 'opentelemetry-api<1.46'
       - name: Install browser
         working-directory: frontend
         run: npx playwright install --with-deps chromium
