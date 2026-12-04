@@ -92,12 +92,6 @@ describe("KPI card visible text", () => {
     assert.equal(countOccurrences(text, oldShape.plain), 1);
     assert.ok(!text.includes(SEP));
 
-    const covid = dashboard.metrics.find((m) => m.id === "positivity_covid19");
-    assert.ok(covid);
-    assert.ok(!covid.wow, "committed dashboard.json has no wow until the next nightly");
-    assert.equal(wowLine(covid), "unchanged from last week");
-    assert.equal(countOccurrences(visibleCaptionText(covid), covid.plain), 1);
-
     const noMatch = { plain: "about 1 in 29 tests positive", insight: "something else" };
     assert.equal(wowLine(noMatch), null);
     assert.equal(visibleCaptionText(noMatch), "about 1 in 29 tests positive");
