@@ -5,11 +5,36 @@ import type { AdaptedAskResponse } from "../agent/contract";
 import AgentAnswer from "../components/AgentAnswer";
 import { getParam, setParams } from "../lib/urlState";
 
+import publishedDashboard from "../../../site/data/dashboard.json";
+
+const EXAMPLE_QUESTION = "What's COVID-19 test positivity in plain English?";
+const metric = publishedDashboard.metrics.find((entry) => entry.id === "positivity_covid19");
+const example =
+  metric &&
+  typeof metric.value === "number" &&
+  Number.isFinite(metric.value) &&
+  metric.value >= 0 &&
+  metric.value <= 1 &&
+  metric.week_ending &&
+  metric.source_table &&
+  publishedDashboard.generated_at
+    ? {
+        percent: new Intl.NumberFormat("en-US", {
+          style: "percent",
+          minimumFractionDigits: 1,
+          maximumFractionDigits: 1,
+        }).format(metric.value),
+        weekEnding: metric.week_ending,
+        sourceTable: metric.source_table,
+        publishedAt: publishedDashboard.generated_at,
+      }
+    : null;
+
 const SUGGESTED_QUESTIONS = [
   // Hospital / clinic ops
   "Which states are High or Very High this CDC week?",
   // Infection prevention / nursing
-  "What's COVID-19 test positivity in plain English?",
+  EXAMPLE_QUESTION,
   // Research coordinator
   "What is the latest RESP-NET COVID-NET overall hospitalization rate and week ending?",
   // Epidemiologist / analyst
@@ -33,11 +58,11 @@ export default function AskData() {
   const bootstrapped = useRef(false);
 
   useEffect(() => {
-    chatEndRef.current?.scrollIntoView({ behavior: "smooth" });
+    if (messages.length > 0) chatEndRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages]);
 
   const sendMessage = async (question: string) => {
-    if (!question.trim()) return;
+    if (loading || !question.trim()) return;
     const q = question.trim();
     setInput("");
     setParams({ q });
@@ -97,13 +122,41 @@ export default function AskData() {
         {shareHint ? <p className="page-disclaimer" role="status">{shareHint}</p> : null}
       </div>
 
+      {example && (
+        <details className="card" style={{ marginBottom: 16, padding: "16px 20px" }}>
+          <summary style={{ cursor: "pointer", fontWeight: 600 }}>Try an instant example</summary>
+          <div style={{ display: "grid", gap: 8, marginTop: 12 }}>
+            <p className="page-disclaimer">Published snapshot · not a live AI answer</p>
+            <strong>{EXAMPLE_QUESTION}</strong>
+            <p>
+              <strong>{example.percent}</strong> of reported tests were positive for COVID-19
+              in the CDC reporting week ending{" "}
+              <time dateTime={example.weekEnding}>{example.weekEnding}</time>.
+            </p>
+            <p className="page-disclaimer">
+              Source table: <code>{example.sourceTable}</code>. Snapshot built{" "}
+              <time dateTime={example.publishedAt}>{example.publishedAt.slice(0, 10)} UTC</time>.
+            </p>
+            <button
+              type="button"
+              className="suggest-btn"
+              style={{ justifySelf: "start" }}
+              disabled={loading}
+              onClick={() => void sendMessage(EXAMPLE_QUESTION)}
+            >
+              Ask this question live
+            </button>
+          </div>
+        </details>
+      )}
+
       <div className="fade-in">
         <div className="card" style={{ display: "flex", flexDirection: "column", minHeight: 560, padding: 0 }}>
           <div style={{ flex: 1, overflowY: "auto", padding: 24 }}>
             {messages.length === 0 && !loading && (
               <div className="empty-state">
                 <MessageSquare size={40} strokeWidth={1.5} color="#6b6b6b" style={{ margin: "0 auto 14px" }} />
-                <h3>Try a question about this week’s data</h3>
+                <h3>Ask live about this week’s data</h3>
                 <p>
                   You’ll see the answer, the data week it used, tool steps, latency, and (if available) token counts.
                   Shareable links use <code>?q=</code>.

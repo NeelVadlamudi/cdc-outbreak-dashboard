@@ -143,7 +143,34 @@ try {
     } else {
       assert.equal(await page.locator('.js-plotly-plot').count(), 0, 'Ask has no chart until a question is answered');
       await page.getByPlaceholder(/Ask about COVID/).waitFor();
-      result.note = 'Input-only Ask page: no chart or live submission expected';
+      const published = JSON.parse(readFileSync(resolve(site, 'data/dashboard.json')));
+      const metric = published.metrics.find(entry => entry.id === 'positivity_covid19');
+      assert.ok(metric);
+      const percent = new Intl.NumberFormat('en-US', {
+        style: 'percent', minimumFractionDigits: 1, maximumFractionDigits: 1,
+      }).format(metric.value);
+      await page.evaluate(() => {
+        window.__failedAskAttempts = [];
+        const original = window.fetch;
+        window.fetch = function(input, options) {
+          if (String(input).endsWith('/api/agent/ask')) {
+            window.__failedAskAttempts.push(options?.method);
+            return Promise.reject(new TypeError('Ask service unavailable'));
+          }
+          return original.call(this, input, options);
+        };
+      });
+      await page.getByText('Try an instant example', { exact: true }).click();
+      const example = page.locator('details').filter({ hasText: 'Published snapshot · not a live AI answer' });
+      await example.getByText(percent, { exact: true }).waitFor();
+      await example.getByText(metric.week_ending, { exact: true }).waitFor();
+      await example.getByText(metric.source_table, { exact: true }).waitFor();
+      assert.equal(await page.evaluate(() => window.__failedAskAttempts.length), 0);
+      await example.getByRole('button', { name: 'Ask this question live' }).click();
+      await page.getByRole('status').filter({ hasText: 'Ask temporarily unavailable' }).waitFor({ timeout: 20000 });
+      assert.deepEqual(await page.evaluate(() => window.__failedAskAttempts), ['POST', 'POST', 'POST']);
+      await example.getByText(percent, { exact: true }).waitFor();
+      result.note = 'Published Ask example works without the API and stays visible after live Ask fails';
     }
     if (expected.path === 'simulator') {
       await page.locator('#simulation-source').filter({ hasText: 'pre-built default result' }).waitFor();
