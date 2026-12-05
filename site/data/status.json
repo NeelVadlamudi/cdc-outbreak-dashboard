@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T10:42:07Z",
+  "generated_at": "2026-12-05T02:56:56Z",
   "run": {
     "result": "success",
-    "started_at": "2026-12-04T10:39:49Z",
-    "finished_at": "2026-12-04T10:42:07Z",
-    "url": "https://github.com/NeelVadlamudi/cdc-outbreak-dashboard/actions/runs/47317858173",
-    "commit": "c6dd6c6d674fb348d0881fddfecf80184ccdfb40",
+    "started_at": "2026-12-05T02:54:26Z",
+    "finished_at": "2026-12-05T02:56:56Z",
+    "url": "https://github.com/NeelVadlamudi/cdc-outbreak-dashboard/actions/runs/47470137913",
+    "commit": "8d71a68fb958490eb842a48498c531989f59bf7d",
     "steps": {
       "refresh": "success",
       "release": "success",
@@ -16,18 +16,18 @@
   },
   "eval": {
     "model": "gemini-3.5-flash-lite",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "question_set": "cdc-q60-v1",
     "summary": {
       "question_set": "cdc-q60-v1",
       "questions": 60,
-      "numeric_accuracy": 89.6,
+      "numeric_accuracy": 93.8,
       "tool_choice": 100.0,
-      "correct_refusals": 91.7,
-      "false_refusals": 10.4,
+      "correct_refusals": 100.0,
+      "false_refusals": 6.2,
       "grounded_answers": 100.0,
-      "median_s": 1.15,
-      "p95_s": 1.57,
+      "median_s": 1.31,
+      "p95_s": 1.87,
       "median_input_tokens": null,
       "median_output_tokens": null
     },
@@ -51,8 +51,8 @@
     "drops": []
   },
   "backtest": {
-    "run_at": "2026-12-04T10:40:46Z",
-    "data_through": "2026-11-21",
+    "run_at": "2026-12-05T02:55:25Z",
+    "data_through": "2026-11-28",
     "notes": [
       "LSTM on COVID-NET does not beat last week's value at any horizon.",
       "XGBoost on COVID-NET does not beat last week's value at any horizon.",
@@ -61,7 +61,7 @@
       "LSTM on RSV-NET does not beat last week's value at any horizon.",
       "XGBoost on RSV-NET does not beat last week's value at any horizon.",
       "LSTM on Combined does not beat last week's value at any horizon.",
-      "XGBoost on Combined beats last week's value only at h3, h4."
+      "XGBoost on Combined beats last week's value only at h3."
     ]
   },
   "freshness": {
@@ -71,32 +71,32 @@
         "table": "ari_activity",
         "dataset": null,
         "legacy": null,
-        "latest_week": "2026-11-21",
-        "age_days": 13,
+        "latest_week": "2026-11-28",
+        "age_days": 7,
         "stale": false
       },
       {
         "table": "hospitalization_rates",
         "dataset": null,
         "legacy": null,
-        "latest_week": "2026-11-21",
-        "age_days": 13,
+        "latest_week": "2026-11-28",
+        "age_days": 7,
         "stale": false
       },
       {
         "table": "test_positivity",
         "dataset": null,
         "legacy": null,
-        "latest_week": "2026-11-21",
-        "age_days": 13,
+        "latest_week": "2026-11-28",
+        "age_days": 7,
         "stale": false
       },
       {
         "table": "wastewater_sites",
         "dataset": "atcp-73re",
         "legacy": false,
-        "latest_week": "2026-11-21",
-        "age_days": 13,
+        "latest_week": "2026-11-28",
+        "age_days": 7,
         "stale": false
       },
       {

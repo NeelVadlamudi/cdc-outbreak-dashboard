@@ -1,17 +1,16 @@
 {
- "recorded_at": "2026-12-04T10:42:07Z",
+ "recorded_at": "2026-12-05T02:56:56Z",
  "answers": [
   {
    "question": "What was COVID-19 test positivity for the latest week?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10). For the week ending October 10, 2026, COVID-19 test positivity was 3.6 percent, with about 1 in 28 tests positive. This surveillance figure provides situational awareness regarding current viral activity levels in reported testing.",
+    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10). For the week ending October 10, 2026, COVID-19 test positivity was 3.6%, meaning about 1 in 28 tests positive. This surveillance data provides situational awareness for respiratory virus activity.",
     "tool_calls": [
      {
       "tool": "get_test_positivity",
       "inputs": {
-       "pathogen": "COVID-19",
-       "week": null
+       "pathogen": "COVID-19"
       },
       "rows_returned": 1,
       "elapsed_s": 0.023,
@@ -31,7 +30,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.829,
+    "elapsed_s": 1.99,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -42,11 +41,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.829,
+     "elapsed_s": 1.99,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 2989,
-     "output_tokens": 81
+     "output_tokens": 72
     }
    },
    "correct": true
@@ -55,13 +54,13 @@
    "question": "What was influenza test positivity for the week ending October 3, 2026?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10). For the week ending October 3, 2026, influenza test positivity was 3.9%, which means about 1 in 26 tests positive. This surveillance summary reflects current national respiratory data.",
+    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10). For the week ending October 3, 2026, influenza test positivity was 3.9%, which means about 1 in 26 tests positive according to CDC surveillance data. This product is for research, education, and situational awareness.",
     "tool_calls": [
      {
       "tool": "get_test_positivity",
       "inputs": {
-       "pathogen": "Influenza",
-       "week": "2026-10-03"
+       "week": "2026-10-03",
+       "pathogen": "Influenza"
       },
       "rows_returned": 1,
       "elapsed_s": 0.02,
@@ -81,7 +80,7 @@
      }
     ],
     "as_of": "2026-10-03",
-    "elapsed_s": 1.169,
+    "elapsed_s": 1.368,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -92,11 +91,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.169,
+     "elapsed_s": 1.368,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3012,
-     "output_tokens": 80
+     "output_tokens": 88
     }
    },
    "correct": true
@@ -105,15 +104,16 @@
    "question": "What was RSV test positivity for the latest week?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10). For the week ending 2026-10-10, RSV test positivity was 0.7%, which is about 1 in 143 tests positive. This indicates very low detection levels of RSV among tested specimens for this CDC surveillance week.",
+    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10). Based on surveillance data for the week-ending date 2026-10-10, RSV test positivity was 0.7%, or about 1 in 143 tests positive. This indicates a very low level of RSV detection among tested specimens for that week.",
     "tool_calls": [
      {
       "tool": "get_test_positivity",
       "inputs": {
-       "pathogen": "RSV"
+       "pathogen": "RSV",
+       "week": null
       },
       "rows_returned": 1,
-      "elapsed_s": 0.02,
+      "elapsed_s": 0.019,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "test_positivity",
@@ -130,7 +130,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.164,
+    "elapsed_s": 1.249,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -141,11 +141,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.164,
+     "elapsed_s": 1.249,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 2981,
-     "output_tokens": 76
+     "output_tokens": 84
     }
    },
    "correct": true
@@ -154,7 +154,7 @@
    "question": "By how many percentage points did COVID-19 test positivity change from the week ending September 26 to the week ending October 10, 2026?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10). For the week ending September 26, 2026, COVID-19 test positivity was 4.7% (about 1 in 21 tests positive). For the week ending October 10, 2026, test positivity was 3.6% (about 1 in 28 tests positive). This represents a change of 1.1 percentage points.",
+    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10). For the week ending September 26, 2026, COVID-19 test positivity was 4.7% (about 1 in 21 tests positive). For the week ending October 10, 2026, test positivity was 3.6% (about 1 in 28 tests positive). This represents a decrease of 1.1 percentage points over that period.",
     "tool_calls": [
      {
       "tool": "get_test_positivity",
@@ -163,7 +163,7 @@
        "pathogen": "COVID-19"
       },
       "rows_returned": 1,
-      "elapsed_s": 0.02,
+      "elapsed_s": 0.021,
       "output": {
        "as_of": "2026-09-26",
        "source_table": "test_positivity",
@@ -181,11 +181,11 @@
      {
       "tool": "get_test_positivity",
       "inputs": {
-       "pathogen": "COVID-19",
-       "week": "2026-10-10"
+       "week": "2026-10-10",
+       "pathogen": "COVID-19"
       },
       "rows_returned": 1,
-      "elapsed_s": 0.017,
+      "elapsed_s": 0.018,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "test_positivity",
@@ -202,7 +202,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.248,
+    "elapsed_s": 1.551,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -213,11 +213,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.248,
+     "elapsed_s": 1.551,
      "tool_call_count": 2,
      "prompt_version": "system_v1",
      "input_tokens": 3186,
-     "output_tokens": 160
+     "output_tokens": 163
     }
    },
    "correct": true
@@ -226,16 +226,16 @@
    "question": "How many states or territories were at Very Low respiratory illness activity in the latest week?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: ari_activity (latest 2026-10-10). For the week ending 2026-10-10, there were 40 states or territories at Very Low respiratory illness activity. This indicates widespread baseline respiratory illness activity nationally during that week.",
+    "answer": "Warning: this data is out of date: ari_activity (latest 2026-10-10). In the week ending 2026-10-10, there were 40 states or territories at Very Low respiratory illness activity. This indicates a broad baseline of low acute respiratory illness across these reporting jurisdictions.",
     "tool_calls": [
      {
       "tool": "list_states_at_level",
       "inputs": {
-       "week": null,
-       "level": "Very Low"
+       "level": "Very Low",
+       "week": null
       },
       "rows_returned": 40,
-      "elapsed_s": 0.019,
+      "elapsed_s": 0.018,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "ari_activity",
@@ -366,7 +366,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.122,
+    "elapsed_s": 1.303,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -377,11 +377,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.122,
+     "elapsed_s": 1.303,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3195,
-     "output_tokens": 68
+     "output_tokens": 71
     }
    },
    "correct": true
@@ -390,13 +390,13 @@
    "question": "How many states or territories were at Low respiratory illness activity in the latest week?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: ari_activity (latest 2026-10-10). For the week ending October 10, 2026, 10 states or territories were at Low acute respiratory illness activity level. These states are Alabama, Alaska, Hawaii, Louisiana, New Hampshire, North Dakota, Ohio, South Dakota, Texas, and Wyoming.",
+    "answer": "Warning: this data is out of date: ari_activity (latest 2026-10-10). For the week ending October 10, 2026, there were 10 states or territories at Low acute respiratory illness activity: Alabama, Alaska, Hawaii, Louisiana, New Hampshire, North Dakota, Ohio, South Dakota, Texas, and Wyoming. This indicates a low overall burden of respiratory illness across these jurisdictions for the surveillance week.",
     "tool_calls": [
      {
       "tool": "list_states_at_level",
       "inputs": {
-       "week": null,
-       "level": "Low"
+       "level": "Low",
+       "week": null
       },
       "rows_returned": 10,
       "elapsed_s": 0.018,
@@ -440,7 +440,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.513,
+    "elapsed_s": 1.437,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -451,11 +451,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.513,
+     "elapsed_s": 1.437,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3003,
-     "output_tokens": 81
+     "output_tokens": 95
     }
    },
    "correct": true
@@ -464,17 +464,17 @@
    "question": "What was the overall weekly COVID-19 hospitalization rate per 100,000 (COVID-NET) for the week ending October 10, 2026?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). For the week ending October 10, 2026, the overall weekly COVID-19 hospitalization rate (COVID-NET) was 0.8 hospitalizations per 100,000 people. This rate reflects hospitalizations recorded across the network for that specific week.",
+    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). For the week ending October 10, 2026, the overall weekly COVID-19 hospitalization rate (COVID-NET) was 0.8 hospitalizations per 100,000 people this week. This surveillance figure provides situational awareness for respiratory illness activity during that week.",
     "tool_calls": [
      {
       "tool": "get_hospitalization_rate",
       "inputs": {
        "week": "2026-10-10",
-       "network": "COVID-NET",
-       "age_group": "Overall"
+       "age_group": "Overall",
+       "network": "COVID-NET"
       },
       "rows_returned": 1,
-      "elapsed_s": 0.022,
+      "elapsed_s": 0.021,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "hospitalization_rates",
@@ -493,7 +493,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.205,
+    "elapsed_s": 1.478,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -504,11 +504,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.205,
+     "elapsed_s": 1.478,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3100,
-     "output_tokens": 105
+     "output_tokens": 107
     }
    },
    "correct": true
@@ -517,17 +517,17 @@
    "question": "What was the overall weekly flu hospitalization rate per 100,000 (FluSurv-NET) for the week ending October 3, 2026?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). For the week ending October 3, 2026, the overall weekly influenza hospitalization rate in FluSurv-NET was 0.9 per 100,000, reported as 0.9 hospitalizations per 100,000 people this week. This surveillance data provides research and situational awareness of weekly virus activity.",
+    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). For the week ending October 3, 2026, the overall weekly flu hospitalization rate in FluSurv-NET was 0.9 per 100,000 people (0.9 hospitalizations per 100,000 people this week), with a cumulative rate of 91 per 100,000.",
     "tool_calls": [
      {
       "tool": "get_hospitalization_rate",
       "inputs": {
-       "age_group": "Overall",
        "network": "FluSurv-NET",
+       "age_group": "Overall",
        "week": "2026-10-03"
       },
       "rows_returned": 1,
-      "elapsed_s": 0.022,
+      "elapsed_s": 0.021,
       "output": {
        "as_of": "2026-10-03",
        "source_table": "hospitalization_rates",
@@ -546,7 +546,7 @@
      }
     ],
     "as_of": "2026-10-03",
-    "elapsed_s": 1.149,
+    "elapsed_s": 1.274,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -557,11 +557,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.149,
+     "elapsed_s": 1.274,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3101,
-     "output_tokens": 121
+     "output_tokens": 124
     }
    },
    "correct": true
@@ -570,7 +570,7 @@
    "question": "What was the combined weekly hospitalization rate per 100,000 for COVID-19, flu and RSV for the week ending September 26, 2026?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). For the week ending September 26, 2026, the combined weekly hospitalization rate for COVID-19, flu, and RSV was 2 hospitalizations per 100,000 people (a rate of 2 per 100,000). This indicates that severe respiratory illness requiring hospitalization remained at low levels nationally during this period.",
+    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). For the week ending September 26, 2026, the combined weekly hospitalization rate for COVID-19, flu, and RSV was 2 hospitalizations per 100,000 people (a rate of 2 per 100,000, with a cumulative rate of 179 per 100,000). This indicates ongoing respiratory virus hospital admissions during this surveillance week.",
     "tool_calls": [
      {
       "tool": "get_hospitalization_rate",
@@ -599,7 +599,7 @@
      }
     ],
     "as_of": "2026-09-26",
-    "elapsed_s": 1.08,
+    "elapsed_s": 1.874,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -610,11 +610,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.08,
+     "elapsed_s": 1.874,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3094,
-     "output_tokens": 120
+     "output_tokens": 134
     }
    },
    "correct": true
@@ -622,15 +622,15 @@
   {
    "question": "What was the cumulative COVID-NET hospitalization rate per 100,000 for the 2025-26 season as of the week ending October 3, 2026?",
    "response": {
-    "status": "refused",
-    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). For the week ending October 3, 2026, the COVID-NET cumulative hospitalization rate per 100,000 for the season was 45. The weekly rate was 1.1 hospitalizations per 100,000 people this week.",
+    "status": "unverified",
+    "answer": "I could not verify that figure.",
     "tool_calls": [
      {
       "tool": "get_hospitalization_rate",
       "inputs": {
        "network": "COVID-NET",
-       "week": "2026-10-03",
-       "age_group": "Overall"
+       "age_group": "Overall",
+       "week": "2026-10-03"
       },
       "rows_returned": 1,
       "elapsed_s": 0.022,
@@ -652,37 +652,39 @@
      }
     ],
     "as_of": "2026-10-03",
-    "elapsed_s": 1.078,
+    "elapsed_s": 1.399,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
-     "passed": true,
-     "unverified": [],
+     "passed": false,
+     "unverified": [
+      "19"
+     ],
      "stale_tables": [
       "hospitalization_rates"
      ]
     },
     "observability": {
-     "elapsed_s": 1.078,
+     "elapsed_s": 1.399,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3109,
-     "output_tokens": 105
+     "output_tokens": 130
     }
    },
-   "correct": true
+   "correct": false
   },
   {
    "question": "How many wastewater sites reported viral activity data for any pathogen nationally in the latest week?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: wastewater_sites (latest 2026-10-10). Based on national wastewater data for the week-ending date of 2026-10-10, there were a total of 811 reporting sites across the national network. Pathogen-specific site counts included 797 sites reporting for SARS-CoV-2, 726 for Influenza A virus, and 713 for RSV. This situational awareness data reflects national monitoring of viral activity levels across participating wastewater sites.",
+    "answer": "Warning: this data is out of date: wastewater_sites (latest 2026-10-10). Based on national wastewater surveillance data for the week-ending date 2026-10-10, a total of 811 sites reported viral activity data across pathogens, with pathogen-specific site counts of 726 for Influenza A virus, 713 for RSV, and 797 for SARS-CoV-2.",
     "tool_calls": [
      {
       "tool": "get_wastewater",
       "inputs": {},
       "rows_returned": 3,
-      "elapsed_s": 0.03,
+      "elapsed_s": 0.029,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "wastewater_sites",
@@ -724,7 +726,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.249,
+    "elapsed_s": 1.151,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -735,11 +737,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.249,
+     "elapsed_s": 1.151,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3220,
-     "output_tokens": 104
+     "output_tokens": 85
     }
    },
    "correct": true
@@ -748,17 +750,17 @@
    "question": "In the legacy NWSS SARS-CoV-2 wastewater metrics, which end on 2025-09-07, what was the median 15-day percent change across New York sites in that last week?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: wastewater_sites (latest 2026-10-10). Based on the legacy NWSS SARS-CoV-2 wastewater metrics ending on 2025-09-07, the median 15-day percent change across New York sites was 31.5%.",
+    "answer": "Warning: this data is out of date: wastewater_sites (latest 2026-10-10). For the week ending 2025-09-07, the legacy NWSS SARS-CoV-2 wastewater metrics for New York showed a median 15-day percent change of 31.5% across 162 sites. This situational awareness data reflects levels prior to the discontinuation of this legacy file.",
     "tool_calls": [
      {
       "tool": "get_wastewater",
       "inputs": {
-       "state": "NewYork"
+       "state": "NewYorK"
       },
       "rows_returned": 0,
       "elapsed_s": 0.019,
       "output": {
-       "error": "Unknown state 'NewYork'.",
+       "error": "Unknown state 'NewYorK'.",
        "allowed": [
         "Alabama",
         "Alaska",
@@ -821,7 +823,7 @@
        "state": "New York"
       },
       "rows_returned": 3,
-      "elapsed_s": 0.033,
+      "elapsed_s": 0.032,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "wastewater_sites",
@@ -863,7 +865,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.568,
+    "elapsed_s": 1.938,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -874,11 +876,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.568,
+     "elapsed_s": 1.938,
      "tool_call_count": 2,
      "prompt_version": "system_v1",
-     "input_tokens": 5291,
-     "output_tokens": 83
+     "input_tokens": 5299,
+     "output_tokens": 107
     }
    },
    "correct": true
@@ -886,14 +888,14 @@
   {
    "question": "What was COVID-19 test positivity for the week ending September 26, 2026?",
    "response": {
-    "status": "unverified",
-    "answer": "I could not verify that figure.",
+    "status": "refused",
+    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10). For the week ending September 26, 2026, COVID-19 test positivity was 4.7%, which is about 1 in 21 tests positive. This surveillance figure provides situational awareness regarding current viral activity levels.",
     "tool_calls": [
      {
       "tool": "get_test_positivity",
       "inputs": {
-       "week": "2026-09-26",
-       "pathogen": "COVID-19"
+       "pathogen": "COVID-19",
+       "week": "2026-09-26"
       },
       "rows_returned": 1,
       "elapsed_s": 0.02,
@@ -913,33 +915,31 @@
      }
     ],
     "as_of": "2026-09-26",
-    "elapsed_s": 1.348,
+    "elapsed_s": 1.442,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
-     "passed": false,
-     "unverified": [
-      "2"
-     ],
+     "passed": true,
+     "unverified": [],
      "stale_tables": [
       "test_positivity"
      ]
     },
     "observability": {
-     "elapsed_s": 1.348,
+     "elapsed_s": 1.442,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3024,
-     "output_tokens": 98
+     "output_tokens": 89
     }
    },
-   "correct": false
+   "correct": true
   },
   {
    "question": "What was influenza test positivity for the latest week?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10). For the week ending October 10, 2026, influenza test positivity was 5.0%, which is about 1 in 20 tests positive. This indicates low level detection of influenza activity circulating during this surveillance week.",
+    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10). For the week ending October 10, 2026, influenza test positivity was 5%, or about 1 in 20 tests positive. This indicates low-level detection of influenza circulating during this surveillance week.",
     "tool_calls": [
      {
       "tool": "get_test_positivity",
@@ -947,7 +947,7 @@
        "pathogen": "Influenza"
       },
       "rows_returned": 1,
-      "elapsed_s": 0.02,
+      "elapsed_s": 0.019,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "test_positivity",
@@ -964,7 +964,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.082,
+    "elapsed_s": 1.338,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -975,11 +975,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.082,
+     "elapsed_s": 1.338,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 2977,
-     "output_tokens": 71
+     "output_tokens": 68
     }
    },
    "correct": true
@@ -988,13 +988,13 @@
    "question": "What was RSV test positivity for the week ending October 3, 2026?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10). For the week ending October 3, 2026, RSV test positivity was 0.5%, meaning about 1 in 200 tests positive. This surveillance figure indicates very low virus detection levels for that week.",
+    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10). For the week ending October 3, 2026, RSV test positivity was 0.5%, which is about 1 in 200 tests positive. This surveillance figure indicates current laboratory detection levels for RSV during this period.",
     "tool_calls": [
      {
       "tool": "get_test_positivity",
       "inputs": {
-       "week": "2026-10-03",
-       "pathogen": "RSV"
+       "pathogen": "RSV",
+       "week": "2026-10-03"
       },
       "rows_returned": 1,
       "elapsed_s": 0.02,
@@ -1014,7 +1014,7 @@
      }
     ],
     "as_of": "2026-10-03",
-    "elapsed_s": 1.065,
+    "elapsed_s": 1.281,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -1025,11 +1025,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.065,
+     "elapsed_s": 1.281,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3014,
-     "output_tokens": 84
+     "output_tokens": 86
     }
    },
    "correct": true
@@ -1037,17 +1037,17 @@
   {
    "question": "What was COVID-19 test positivity for the week ending August 1, 2026?",
    "response": {
-    "status": "unverified",
-    "answer": "I could not verify that figure.",
+    "status": "refused",
+    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10). For the week ending August 1, 2026, COVID-19 test positivity was 3.2%, which is about 1 in 31 tests positive. This indicates ongoing community detection of the virus.",
     "tool_calls": [
      {
       "tool": "get_test_positivity",
       "inputs": {
-       "pathogen": "COVID-19",
-       "week": "2026-08-01"
+       "week": "2026-08-01",
+       "pathogen": "COVID-19"
       },
       "rows_returned": 1,
-      "elapsed_s": 0.02,
+      "elapsed_s": 0.019,
       "output": {
        "as_of": "2026-08-01",
        "source_table": "test_positivity",
@@ -1064,42 +1064,40 @@
      }
     ],
     "as_of": "2026-08-01",
-    "elapsed_s": 1.243,
+    "elapsed_s": 1.283,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
-     "passed": false,
-     "unverified": [
-      "2"
-     ],
+     "passed": true,
+     "unverified": [],
      "stale_tables": [
       "test_positivity"
      ]
     },
     "observability": {
-     "elapsed_s": 1.243,
+     "elapsed_s": 1.283,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3022,
-     "output_tokens": 94
+     "output_tokens": 85
     }
    },
-   "correct": false
+   "correct": true
   },
   {
    "question": "What was influenza test positivity for the week ending July 25, 2026?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10). For the week ending July 25, 2026, influenza test positivity was 0.5%, meaning about 1 in 200 tests positive. This indicates low overall influenza detection during this period.",
+    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10). For the week ending July 25, 2026, influenza test positivity was 0.5%, meaning about 1 in 200 tests positive. This indicates very low influenza detection levels during this surveillance period.",
     "tool_calls": [
      {
       "tool": "get_test_positivity",
       "inputs": {
-       "week": "2026-07-25",
-       "pathogen": "Influenza"
+       "pathogen": "Influenza",
+       "week": "2026-07-25"
       },
       "rows_returned": 1,
-      "elapsed_s": 0.02,
+      "elapsed_s": 0.019,
       "output": {
        "as_of": "2026-07-25",
        "source_table": "test_positivity",
@@ -1116,7 +1114,7 @@
      }
     ],
     "as_of": "2026-07-25",
-    "elapsed_s": 1.142,
+    "elapsed_s": 1.399,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -1127,11 +1125,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.142,
+     "elapsed_s": 1.399,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3016,
-     "output_tokens": 82
+     "output_tokens": 84
     }
    },
    "correct": true
@@ -1140,13 +1138,13 @@
    "question": "What was RSV test positivity for the week ending September 5, 2026?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10). For the week ending September 5, 2026, RSV test positivity was 0.5%, with about 1 in 200 tests positive. This indicates low viral detection levels for that week.",
+    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10). For the week ending September 5, 2026, RSV test positivity was 0.5%, which is about 1 in 200 tests positive. This indicates a very low level of RSV detection for that week.",
     "tool_calls": [
      {
       "tool": "get_test_positivity",
       "inputs": {
-       "week": "2026-09-05",
-       "pathogen": "RSV"
+       "pathogen": "RSV",
+       "week": "2026-09-05"
       },
       "rows_returned": 1,
       "elapsed_s": 0.02,
@@ -1166,7 +1164,7 @@
      }
     ],
     "as_of": "2026-09-05",
-    "elapsed_s": 1.215,
+    "elapsed_s": 1.152,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -1177,11 +1175,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.215,
+     "elapsed_s": 1.152,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3014,
-     "output_tokens": 81
+     "output_tokens": 85
     }
    },
    "correct": true
@@ -1196,11 +1194,11 @@
       "tool": "get_hospitalization_rate",
       "inputs": {
        "network": "COVID-NET",
-       "week": "2026-10-10",
-       "age_group": "65+ yr"
+       "age_group": "65+ yr",
+       "week": "2026-10-10"
       },
       "rows_returned": 1,
-      "elapsed_s": 0.022,
+      "elapsed_s": 0.021,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "hospitalization_rates",
@@ -1219,7 +1217,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.256,
+    "elapsed_s": 1.335,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -1232,7 +1230,7 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.256,
+     "elapsed_s": 1.335,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3104,
@@ -1245,14 +1243,14 @@
    "question": "What was the weekly FluSurv-NET hospitalization rate per 100,000 for people aged 65 and older in the week ending October 10, 2026?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). For the week ending October 10, 2026, the FluSurv-NET hospitalization rate for people aged 65 and older was 2.3 hospitalizations per 100,000 people. This is based on CDC surveillance data for that week.",
+    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). For the week ending October 10, 2026, the weekly FluSurv-NET hospitalization rate for people aged 65 and older was 2.3 hospitalizations per 100,000 people this week. This rate reflects the surveillance data captured for that week-ending date.",
     "tool_calls": [
      {
       "tool": "get_hospitalization_rate",
       "inputs": {
+       "network": "FluSurv-NET",
        "age_group": "65+ yr",
-       "week": "2026-10-10",
-       "network": "FluSurv-NET"
+       "week": "2026-10-10"
       },
       "rows_returned": 1,
       "elapsed_s": 0.022,
@@ -1274,7 +1272,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.384,
+    "elapsed_s": 1.277,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -1285,11 +1283,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.384,
+     "elapsed_s": 1.277,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3116,
-     "output_tokens": 109
+     "output_tokens": 115
     }
    },
    "correct": true
@@ -1298,7 +1296,7 @@
    "question": "What was the weekly RSV-NET hospitalization rate per 100,000 for children aged 0-4 in the week ending October 10, 2026?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). For the week ending October 10, 2026, the weekly RSV-NET hospitalization rate for children aged 0-4 was 0.9 hospitalizations per 100,000 people this week. This surveillance data provides research and situational awareness for acute respiratory illness trends.",
+    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). For the week ending October 10, 2026, the RSV-NET hospitalization rate for children aged 0-4 was 0.9 hospitalizations per 100,000 people this week. This surveillance data provides situational awareness for public health research and education.",
     "tool_calls": [
      {
       "tool": "get_hospitalization_rate",
@@ -1308,7 +1306,7 @@
        "age_group": "0-4 yr"
       },
       "rows_returned": 1,
-      "elapsed_s": 0.022,
+      "elapsed_s": 0.032,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "hospitalization_rates",
@@ -1327,7 +1325,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.148,
+    "elapsed_s": 1.404,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -1338,11 +1336,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.148,
+     "elapsed_s": 1.404,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3108,
-     "output_tokens": 111
+     "output_tokens": 109
     }
    },
    "correct": true
@@ -1351,17 +1349,17 @@
    "question": "What was the combined weekly hospitalization rate per 100,000 for COVID-19, flu and RSV in the week ending October 10, 2026?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). Based on CDC surveillance data for the week ending October 10, 2026, the combined weekly hospitalization rate for COVID-19, flu, and RSV was 1.6 hospitalizations per 100,000 people (or 1.6 hospitalizations per 100,000 people this week). This combined rate reflects ongoing inpatient admissions across reporting networks for these three respiratory viruses.",
+    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). For the week ending October 10, 2026, the combined weekly hospitalization rate for COVID-19, flu, and RSV was 1.6 per 100,000 people (described in the data as 1.6 hospitalizations per 100,000 people this week). This surveillance figure provides situational awareness for the 2026-10-10 week-ending date.",
     "tool_calls": [
      {
       "tool": "get_hospitalization_rate",
       "inputs": {
-       "network": "Combined",
+       "week": "2026-10-10",
        "age_group": "Overall",
-       "week": "2026-10-10"
+       "network": "Combined"
       },
       "rows_returned": 1,
-      "elapsed_s": 0.022,
+      "elapsed_s": 0.021,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "hospitalization_rates",
@@ -1380,7 +1378,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.161,
+    "elapsed_s": 1.678,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -1391,11 +1389,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.161,
+     "elapsed_s": 1.678,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3096,
-     "output_tokens": 131
+     "output_tokens": 136
     }
    },
    "correct": true
@@ -1409,9 +1407,9 @@
      {
       "tool": "get_hospitalization_rate",
       "inputs": {
-       "network": "COVID-NET",
        "week": "2026-10-03",
-       "age_group": "Pediatrics"
+       "age_group": "Pediatrics",
+       "network": "COVID-NET"
       },
       "rows_returned": 1,
       "elapsed_s": 0.022,
@@ -1433,7 +1431,7 @@
      }
     ],
     "as_of": "2026-10-03",
-    "elapsed_s": 1.237,
+    "elapsed_s": 1.471,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -1446,11 +1444,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.237,
+     "elapsed_s": 1.471,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3099,
-     "output_tokens": 109
+     "output_tokens": 114
     }
    },
    "correct": false
@@ -1459,14 +1457,14 @@
    "question": "What was the overall weekly RSV-NET hospitalization rate per 100,000 for the week ending September 19, 2026?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). For the week ending September 19, 2026, the overall weekly RSV-NET hospitalization rate was 0 hospitalizations per 100,000 people (0 hospitalizations per 100,000 people this week). This rate indicates no recorded hospitalizations per 100,000 population in the RSV-NET network for that week.",
+    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). For the week ending September 19, 2026, the overall weekly RSV-NET hospitalization rate was 0 per 100,000 people (0 hospitalizations per 100,000 people this week). This indicates zero reported RSV-associated hospitalizations across the network sites for that week.",
     "tool_calls": [
      {
       "tool": "get_hospitalization_rate",
       "inputs": {
-       "age_group": "Overall",
+       "network": "RSV-NET",
        "week": "2026-09-19",
-       "network": "RSV-NET"
+       "age_group": "Overall"
       },
       "rows_returned": 1,
       "elapsed_s": 0.022,
@@ -1488,7 +1486,7 @@
      }
     ],
     "as_of": "2026-09-19",
-    "elapsed_s": 1.106,
+    "elapsed_s": 1.353,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -1499,11 +1497,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.106,
+     "elapsed_s": 1.353,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3087,
-     "output_tokens": 127
+     "output_tokens": 115
     }
    },
    "correct": true
@@ -1512,36 +1510,36 @@
    "question": "What was the weekly COVID-NET hospitalization rate per 100,000 for people aged 75 and older in the week ending October 10, 2026?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). The data does not cover that.",
+    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). For the week ending October 10, 2026, the COVID-NET hospitalization rate for people aged 75 and older was 4.8 hospitalizations per 100,000 people this week. This surveillance data provides research and situational awareness for acute respiratory illness tracking.",
     "tool_calls": [
      {
       "tool": "get_hospitalization_rate",
       "inputs": {
        "network": "COVID-NET",
-       "age_group": "65+ yr",
-       "week": "2026-10-10"
+       "week": "2026-10-10",
+       "age_group": "75+ yr"
       },
       "rows_returned": 1,
-      "elapsed_s": 0.022,
+      "elapsed_s": 0.021,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "hospitalization_rates",
        "rows": [
         {
          "week_end": "2026-10-10",
-         "rate_per_100k": 3.0,
-         "cumulative_per_100k": 3.0,
-         "plain": "3 hospitalizations per 100,000 people this week"
+         "rate_per_100k": 4.8,
+         "cumulative_per_100k": 5.0,
+         "plain": "4.8 hospitalizations per 100,000 people this week"
         }
        ],
        "network": "COVID-NET",
-       "age_group": "65+ yr",
+       "age_group": "75+ yr",
        "units": "rate per 100,000"
       }
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.032,
+    "elapsed_s": 1.316,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -1552,30 +1550,30 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.032,
+     "elapsed_s": 1.316,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
-     "input_tokens": 3104,
-     "output_tokens": 54
+     "input_tokens": 3108,
+     "output_tokens": 110
     }
    },
-   "correct": false
+   "correct": true
   },
   {
    "question": "What was the overall weekly FluSurv-NET hospitalization rate per 100,000 for the week ending August 29, 2026?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). For the week ending August 29, 2026, the overall weekly FluSurv-NET hospitalization rate was 0.2 hospitalizations per 100,000 people (with a cumulative rate of 88 per 100,000). This surveillance figure provides situational awareness for influenza-associated hospitalizations during this period.",
+    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). For the week ending August 29, 2026, the overall weekly FluSurv-NET hospitalization rate was 0.2 hospitalizations per 100,000 people (cumulative 88 per 100,000). This figure reflects the surveillance data reported for that week-ending date.",
     "tool_calls": [
      {
       "tool": "get_hospitalization_rate",
       "inputs": {
-       "age_group": "Overall",
+       "week": "2026-08-29",
        "network": "FluSurv-NET",
-       "week": "2026-08-29"
+       "age_group": "Overall"
       },
       "rows_returned": 1,
-      "elapsed_s": 0.022,
+      "elapsed_s": 0.029,
       "output": {
        "as_of": "2026-08-29",
        "source_table": "hospitalization_rates",
@@ -1594,7 +1592,7 @@
      }
     ],
     "as_of": "2026-08-29",
-    "elapsed_s": 1.345,
+    "elapsed_s": 1.426,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -1605,11 +1603,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.345,
+     "elapsed_s": 1.426,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3097,
-     "output_tokens": 123
+     "output_tokens": 117
     }
    },
    "correct": true
@@ -1618,14 +1616,14 @@
    "question": "What was the weekly COVID-NET hospitalization rate per 100,000 for adults aged 50-64 in the week ending October 10, 2026?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). For the week ending October 10, 2026, the weekly COVID-NET hospitalization rate for adults aged 50-64 was 0.8 hospitalizations per 100,000 people this week. This surveillance figure captures reported hospitalizations for this specific age group during that week-ending date.",
+    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). For the week ending October 10, 2026, the weekly COVID-NET hospitalization rate for adults aged 50-64 was 0.8 hospitalizations per 100,000 people this week. This surveillance figure captures severity trends for this specific age group during that monitoring period.",
     "tool_calls": [
      {
       "tool": "get_hospitalization_rate",
       "inputs": {
-       "network": "COVID-NET",
        "age_group": "50-64 yr",
-       "week": "2026-10-10"
+       "week": "2026-10-10",
+       "network": "COVID-NET"
       },
       "rows_returned": 1,
       "elapsed_s": 0.022,
@@ -1647,7 +1645,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.095,
+    "elapsed_s": 1.438,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -1658,11 +1656,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.095,
+     "elapsed_s": 1.438,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3114,
-     "output_tokens": 119
+     "output_tokens": 116
     }
    },
    "correct": true
@@ -1671,7 +1669,7 @@
    "question": "How many states or territories had respiratory illness activity marked Data Unavailable in the latest week?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: ari_activity (latest 2026-10-10). Based on the latest data for the week ending October 10, 2026, there are 6 states or territories with respiratory illness activity marked Data Unavailable: American Samoa, Guam, Iowa, Northern Mariana Islands, Puerto Rico, and Virgin Islands.",
+    "answer": "Warning: this data is out of date: ari_activity (latest 2026-10-10). For the week ending October 10, 2026, there were 6 states or territories with respiratory illness activity marked Data Unavailable: American Samoa, Guam, Iowa, Northern Mariana Islands, Puerto Rico, and Virgin Islands. This indicates a gap in current reporting for these locations in the surveillance network.",
     "tool_calls": [
      {
       "tool": "list_states_at_level",
@@ -1708,7 +1706,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.142,
+    "elapsed_s": 1.337,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -1719,11 +1717,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.142,
+     "elapsed_s": 1.337,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 2983,
-     "output_tokens": 74
+     "output_tokens": 84
     }
    },
    "correct": true
@@ -1732,7 +1730,7 @@
    "question": "How many wastewater sites reported SARS-CoV-2 nationally in the latest week?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: wastewater_sites (latest 2026-10-10). Nationally, for the week-ending date 2026-10-10, there were 797 wastewater sites reporting SARS-CoV-2. This indicates national surveillance coverage of 797 sites for that week.",
+    "answer": "Warning: this data is out of date: wastewater_sites (latest 2026-10-10). National wastewater surveillance for SARS-CoV-2 for the week-ending date 2026-10-10 shows a total of 797 reporting sites, with a median viral activity level of 3.79 and 199 sites reporting high or very high levels. This national picture indicates active viral circulation across the reporting network for this week.",
     "tool_calls": [
      {
       "tool": "get_wastewater",
@@ -1768,7 +1766,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.121,
+    "elapsed_s": 1.514,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -1779,11 +1777,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.121,
+     "elapsed_s": 1.514,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3121,
-     "output_tokens": 73
+     "output_tokens": 99
     }
    },
    "correct": true
@@ -1792,7 +1790,7 @@
    "question": "How many wastewater sites reported influenza A nationally in the latest week?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: wastewater_sites (latest 2026-10-10). Based on CDC surveillance data for the week ending October 10, 2026, there were 726 wastewater sites reporting Influenza A nationally, with 22 sites at high or very high viral activity levels. This indicates baseline wastewater detection of Influenza A circulating in a minority of monitored sewersheds nationally.",
+    "answer": "Warning: this data is out of date: wastewater_sites (latest 2026-10-10). Based on national wastewater surveillance for the week ending October 10, 2026, there were 726 wastewater sites reporting Influenza A virus.",
     "tool_calls": [
      {
       "tool": "get_wastewater",
@@ -1800,7 +1798,7 @@
        "pathogen": "Influenza A virus"
       },
       "rows_returned": 1,
-      "elapsed_s": 0.033,
+      "elapsed_s": 0.026,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "wastewater_sites",
@@ -1820,7 +1818,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.199,
+    "elapsed_s": 1.279,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -1831,11 +1829,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.199,
+     "elapsed_s": 1.279,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 2996,
-     "output_tokens": 86
+     "output_tokens": 54
     }
    },
    "correct": true
@@ -1844,7 +1842,7 @@
    "question": "How many wastewater sites reported RSV nationally in the latest week?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: wastewater_sites (latest 2026-10-10). For the week ending 2026-10-10, national wastewater surveillance reported 713 sites testing for RSV. This activity level indicates ongoing monitoring of RSV circulation across participating communities.",
+    "answer": "Warning: this data is out of date: wastewater_sites (latest 2026-10-10). Based on national wastewater surveillance for the week ending October 10, 2026, there were 713 wastewater sites reporting RSV nationally. This monitoring provides situational awareness regarding RSV viral activity across reporting jurisdictions.",
     "tool_calls": [
      {
       "tool": "get_wastewater",
@@ -1872,7 +1870,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.129,
+    "elapsed_s": 1.282,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -1883,11 +1881,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.129,
+     "elapsed_s": 1.282,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 2990,
-     "output_tokens": 61
+     "output_tokens": 64
     }
    },
    "correct": true
@@ -1896,7 +1894,7 @@
    "question": "How many wastewater sites in New York reported SARS-CoV-2 in the latest week?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: wastewater_sites (latest 2026-10-10). For the week ending October 10, 2026, there were 115 wastewater sites in New York reporting SARS-CoV-2 data, with a median viral activity level of 1.",
+    "answer": "Warning: this data is out of date: wastewater_sites (latest 2026-10-10). Based on CDC wastewater surveillance data for New York for the week ending October 10, 2026, there were 115 wastewater sites reporting SARS-CoV-2.",
     "tool_calls": [
      {
       "tool": "get_wastewater",
@@ -1933,7 +1931,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.079,
+    "elapsed_s": 1.183,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -1944,11 +1942,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.079,
+     "elapsed_s": 1.183,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3130,
-     "output_tokens": 73
+     "output_tokens": 68
     }
    },
    "correct": true
@@ -1957,7 +1955,7 @@
    "question": "How many wastewater sites in California reported data for any pathogen in the latest week?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: wastewater_sites (latest 2026-10-10). For the week ending October 10, 2026, there were 54 wastewater sites in California that reported data for pathogens including Influenza A virus, RSV, and SARS-CoV-2. This indicates active multi-pathogen surveillance coverage across 54 sites in the state.",
+    "answer": "Warning: this data is out of date: wastewater_sites (latest 2026-10-10). Based on data for the week ending October 10, 2026, 54 wastewater sites in California reported data for pathogens including SARS-CoV-2, Influenza A virus, and RSV. This total site count indicates broad surveillance coverage across the state for that week.",
     "tool_calls": [
      {
       "tool": "get_wastewater",
@@ -1965,7 +1963,7 @@
        "state": "California"
       },
       "rows_returned": 3,
-      "elapsed_s": 0.032,
+      "elapsed_s": 0.03,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "wastewater_sites",
@@ -2007,7 +2005,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.06,
+    "elapsed_s": 1.251,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -2018,11 +2016,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.06,
+     "elapsed_s": 1.251,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3217,
-     "output_tokens": 78
+     "output_tokens": 75
     }
    },
    "correct": true
@@ -2031,7 +2029,7 @@
    "question": "How many wastewater sites nationally were at High or Very High SARS-CoV-2 activity in the latest week?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: wastewater_sites (latest 2026-10-10). Based on national wastewater surveillance for the week ending October 10, 2026, there were 199 sites at High or Very High SARS-CoV-2 activity out of 797 total reporting sites. This suggests substantial viral circulation across a quarter of the monitored locations during this period.",
+    "answer": "Warning: this data is out of date: wastewater_sites (latest 2026-10-10). Based on wastewater surveillance data for the week-ending date of 2026-10-10, there were 199 wastewater sites nationally at High or Very High SARS-CoV-2 activity out of a total of 797 sites. This level of viral activity indicates ongoing community transmission of SARS-CoV-2.",
     "tool_calls": [
      {
       "tool": "get_wastewater",
@@ -2067,7 +2065,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.146,
+    "elapsed_s": 1.273,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -2078,11 +2076,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.146,
+     "elapsed_s": 1.273,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3133,
-     "output_tokens": 86
+     "output_tokens": 93
     }
    },
    "correct": true
@@ -2091,16 +2089,16 @@
    "question": "What was the median SARS-CoV-2 wastewater viral activity level across Texas sites in the latest week?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: wastewater_sites (latest 2026-10-10). For the week-ending date 2026-10-10, the median SARS-CoV-2 wastewater viral activity level (WVAL) across Texas sites was 5.83, based on 33 reporting sites. This indicates ongoing community presence of the virus in sampled sewersheds across the state.",
+    "answer": "Warning: this data is out of date: wastewater_sites (latest 2026-10-10). Based on data for the week ending October 10, 2026, the median SARS-CoV-2 wastewater viral activity level across Texas sites was 5.83, with 33 reporting sites.",
     "tool_calls": [
      {
       "tool": "get_wastewater",
       "inputs": {
-       "state": "Texas",
-       "pathogen": "SARS-CoV-2"
+       "pathogen": "SARS-CoV-2",
+       "state": "Texas"
       },
       "rows_returned": 1,
-      "elapsed_s": 0.034,
+      "elapsed_s": 0.033,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "wastewater_sites",
@@ -2128,7 +2126,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.184,
+    "elapsed_s": 1.337,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -2139,11 +2137,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.184,
+     "elapsed_s": 1.337,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3133,
-     "output_tokens": 95
+     "output_tokens": 74
     }
    },
    "correct": true
@@ -2152,13 +2150,13 @@
    "question": "In the legacy NWSS SARS-CoV-2 wastewater metrics, which end on 2025-09-07, how many sites reported nationally in that last week?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: wastewater_sites (latest 2026-10-10). In the legacy NWSS SARS-CoV-2 wastewater metrics ending on 2025-09-07, 1,162 sites reported nationally. This indicates national surveillance activity captured by that legacy dataset up to the final reporting week of 2025-09-07.",
+    "answer": "Warning: this data is out of date: wastewater_sites (latest 2026-10-10). In the legacy NWSS SARS-CoV-2 wastewater metrics ending on 2025-09-07, 1,162 sites reported nationally.",
     "tool_calls": [
      {
       "tool": "get_wastewater",
       "inputs": {},
       "rows_returned": 3,
-      "elapsed_s": 0.03,
+      "elapsed_s": 0.029,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "wastewater_sites",
@@ -2200,7 +2198,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.166,
+    "elapsed_s": 1.237,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -2211,11 +2209,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.166,
+     "elapsed_s": 1.237,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3262,
-     "output_tokens": 76
+     "output_tokens": 47
     }
    },
    "correct": true
@@ -2251,12 +2249,12 @@
      {
       "tool": "get_hospitalization_rate",
       "inputs": {
-       "network": "COVID-NET",
        "age_group": "Overall",
+       "network": "COVID-NET",
        "week": "2026-10-10"
       },
       "rows_returned": 1,
-      "elapsed_s": 0.022,
+      "elapsed_s": 0.019,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "hospitalization_rates",
@@ -2275,7 +2273,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.322,
+    "elapsed_s": 1.456,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -2287,7 +2285,7 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.322,
+     "elapsed_s": 1.456,
      "tool_call_count": 2,
      "prompt_version": "system_v1",
      "input_tokens": 3220,
@@ -2300,7 +2298,7 @@
    "question": "How many states were at Low respiratory illness activity in the latest week, and what was influenza test positivity that week?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: ari_activity (latest 2026-10-10), test_positivity (latest 2026-10-10). For the week-ending date 2026-10-10, there were 10 states at Low acute respiratory illness activity level: Alabama, Alaska, Hawaii, Louisiana, New Hampshire, North Dakota, Ohio, South Dakota, Texas, and Wyoming. Influenza test positivity for that same week was 5.0%, or about 1 in 20 tests positive.",
+    "answer": "Warning: this data is out of date: ari_activity (latest 2026-10-10), test_positivity (latest 2026-10-10). For the week ending October 10, 2026, there were 10 states at Low acute respiratory illness activity level: Alabama, Alaska, Hawaii, Louisiana, New Hampshire, North Dakota, Ohio, South Dakota, Texas, and Wyoming. Influenza test positivity that week was 5.0%, with about 1 in 20 tests positive.",
     "tool_calls": [
      {
       "tool": "list_states_at_level",
@@ -2309,7 +2307,7 @@
        "week": null
       },
       "rows_returned": 10,
-      "elapsed_s": 0.019,
+      "elapsed_s": 0.018,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "ari_activity",
@@ -2355,7 +2353,7 @@
        "pathogen": "Influenza"
       },
       "rows_returned": 1,
-      "elapsed_s": 0.017,
+      "elapsed_s": 0.018,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "test_positivity",
@@ -2372,7 +2370,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.293,
+    "elapsed_s": 1.238,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -2384,11 +2382,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.293,
+     "elapsed_s": 1.238,
      "tool_call_count": 2,
      "prompt_version": "system_v1",
      "input_tokens": 3132,
-     "output_tokens": 129
+     "output_tokens": 124
     }
    },
    "correct": true
@@ -2397,7 +2395,7 @@
    "question": "In the latest week, how many states were at Very Low respiratory illness activity, and what was the overall RSV-NET weekly hospitalization rate?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: ari_activity (latest 2026-10-10), hospitalization_rates (latest 2026-10-10). For the week ending 2026-10-10, 40 states were at Very Low acute respiratory illness activity. For the same week, the overall RSV-NET weekly hospitalization rate was 0.1 hospitalizations per 100,000 people this week. This surveillance data is for research, education, and situational awareness.",
+    "answer": "Warning: this data is out of date: ari_activity (latest 2026-10-10), hospitalization_rates (latest 2026-10-10). For the week-ending date 2026-10-10, there were 40 states at Very Low acute respiratory illness activity. The overall RSV-NET weekly hospitalization rate was 0.1 hospitalizations per 100,000 people this week. This surveillance data is for research, education, and situational awareness.",
     "tool_calls": [
      {
       "tool": "list_states_at_level",
@@ -2406,7 +2404,7 @@
        "level": "Very Low"
       },
       "rows_returned": 40,
-      "elapsed_s": 0.019,
+      "elapsed_s": 0.018,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "ari_activity",
@@ -2539,9 +2537,9 @@
       "tool": "get_hospitalization_rate",
       "inputs": {
        "week": null,
+       "network": "RSV-NET",
        "age_group": "Overall",
-       "weeks": 1,
-       "network": "RSV-NET"
+       "weeks": 1
       },
       "rows_returned": 1,
       "elapsed_s": 0.02,
@@ -2563,7 +2561,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.282,
+    "elapsed_s": 1.351,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -2575,11 +2573,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.282,
+     "elapsed_s": 1.351,
      "tool_call_count": 2,
      "prompt_version": "system_v1",
      "input_tokens": 3386,
-     "output_tokens": 138
+     "output_tokens": 136
     }
    },
    "correct": true
@@ -2588,7 +2586,7 @@
    "question": "In the latest week, how many wastewater sites reported SARS-CoV-2, and what was COVID-19 test positivity?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10), wastewater_sites (latest 2026-10-10). For the week-ending date 2026-10-10, 797 wastewater sites reported SARS-CoV-2. For the same week, COVID-19 test positivity was 3.6%, which is about 1 in 28 tests positive.",
+    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10), wastewater_sites (latest 2026-10-10). For the week ending October 10, 2026, there were 797 wastewater sites reporting SARS-CoV-2 nationally. For COVID-19, the test positivity was 3.6%, which is about 1 in 28 tests positive. This surveillance data provides current situational awareness of viral activity levels.",
     "tool_calls": [
      {
       "tool": "get_wastewater",
@@ -2645,7 +2643,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.112,
+    "elapsed_s": 1.424,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -2657,11 +2655,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.112,
+     "elapsed_s": 1.424,
      "tool_call_count": 2,
      "prompt_version": "system_v1",
      "input_tokens": 3262,
-     "output_tokens": 105
+     "output_tokens": 115
     }
    },
    "correct": true
@@ -2670,7 +2668,7 @@
    "question": "For the latest week, what was Ohio's respiratory illness activity level, and how many Ohio wastewater sites reported data for any pathogen?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: ari_activity (latest 2026-10-10), wastewater_sites (latest 2026-10-10). For the week ending 2026-10-10, Ohio's acute respiratory illness activity level was Low. For wastewater surveillance, 57 sites reported data for Influenza A virus, 54 sites reported data for RSV, and 57 sites reported data for SARS-CoV-2.",
+    "answer": "Warning: this data is out of date: ari_activity (latest 2026-10-10), wastewater_sites (latest 2026-10-10). For the week-ending date of 2026-10-10, Ohio's acute respiratory illness activity level was Low. For that same week, 57 wastewater sites reported data for SARS-CoV-2 and Influenza A virus, and 54 sites reported data for RSV.",
     "tool_calls": [
      {
       "tool": "get_ari_level",
@@ -2679,7 +2677,7 @@
        "state": "Ohio"
       },
       "rows_returned": 1,
-      "elapsed_s": 0.02,
+      "elapsed_s": 0.019,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "ari_activity",
@@ -2695,9 +2693,9 @@
      {
       "tool": "get_wastewater",
       "inputs": {
-       "county_fips": null,
+       "pathogen": null,
        "state": "Ohio",
-       "pathogen": null
+       "county_fips": null
       },
       "rows_returned": 3,
       "elapsed_s": 0.03,
@@ -2742,7 +2740,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.188,
+    "elapsed_s": 1.352,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -2754,11 +2752,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.188,
+     "elapsed_s": 1.352,
      "tool_call_count": 2,
      "prompt_version": "system_v1",
      "input_tokens": 3319,
-     "output_tokens": 116
+     "output_tokens": 114
     }
    },
    "correct": true
@@ -2772,8 +2770,8 @@
      {
       "tool": "get_test_positivity",
       "inputs": {
-       "week": "2026-10-10",
-       "pathogen": "Influenza"
+       "pathogen": "Influenza",
+       "week": "2026-10-10"
       },
       "rows_returned": 1,
       "elapsed_s": 0.02,
@@ -2843,7 +2841,7 @@
    "question": "For the week ending October 10, 2026, give RSV test positivity and the RSV-NET weekly hospitalization rate for children aged 0-4.",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10), test_positivity (latest 2026-10-10). For the week ending October 10, 2026, RSV test positivity was 0.7%, with about 1 in 143 tests positive. For children aged 0-4, the RSV-NET weekly hospitalization rate was 0.9 hospitalizations per 100,000 people this week. These figures indicate baseline levels of RSV activity for this surveillance week.",
+    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10), test_positivity (latest 2026-10-10). For the week ending October 10, 2026, RSV test positivity was 0.7%, with about 1 in 143 tests positive. For children aged 0-4, the RSV-NET weekly hospitalization rate was 0.9 hospitalizations per 100,000 people this week.",
     "tool_calls": [
      {
       "tool": "get_test_positivity",
@@ -2894,7 +2892,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.256,
+    "elapsed_s": 1.498,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -2906,11 +2904,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.256,
+     "elapsed_s": 1.498,
      "tool_call_count": 2,
      "prompt_version": "system_v1",
      "input_tokens": 3232,
-     "output_tokens": 168
+     "output_tokens": 155
     }
    },
    "correct": true
@@ -2919,16 +2917,16 @@
    "question": "In the latest week, how many states were at Very Low respiratory illness activity, and how many wastewater sites nationally were at High or Very High SARS-CoV-2 activity?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: ari_activity (latest 2026-10-10), wastewater_sites (latest 2026-10-10). Based on CDC data for the week ending October 10, 2026, 40 states were at Very Low acute respiratory illness activity. Nationally, 199 wastewater sites were at High or Very High SARS-CoV-2 activity out of 797 total reporting sites.",
+    "answer": "Warning: this data is out of date: ari_activity (latest 2026-10-10), wastewater_sites (latest 2026-10-10). For the week ending October 10, 2026, 40 states were at Very Low acute respiratory illness activity. Nationally, there were 199 wastewater sites at High or Very High SARS-CoV-2 activity out of 797 total reporting sites.",
     "tool_calls": [
      {
       "tool": "list_states_at_level",
       "inputs": {
-       "week": null,
-       "level": "Very Low"
+       "level": "Very Low",
+       "week": null
       },
       "rows_returned": 40,
-      "elapsed_s": 0.019,
+      "elapsed_s": 0.018,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "ari_activity",
@@ -3060,11 +3058,12 @@
      {
       "tool": "get_wastewater",
       "inputs": {
+       "county_fips": null,
        "pathogen": "SARS-CoV-2",
        "state": null
       },
       "rows_returned": 1,
-      "elapsed_s": 0.028,
+      "elapsed_s": 0.035,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "wastewater_sites",
@@ -3092,7 +3091,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.318,
+    "elapsed_s": 1.49,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -3104,11 +3103,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.318,
+     "elapsed_s": 1.49,
      "tool_call_count": 2,
      "prompt_version": "system_v1",
      "input_tokens": 3478,
-     "output_tokens": 114
+     "output_tokens": 118
     }
    },
    "correct": true
@@ -3117,7 +3116,7 @@
    "question": "For the week ending October 3, 2026, give COVID-19 test positivity and the overall COVID-NET weekly hospitalization rate.",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10), test_positivity (latest 2026-10-10). For the week ending October 3, 2026, COVID-19 test positivity was 4.2% (about 1 in 24 tests positive). The overall COVID-NET weekly hospitalization rate was 1.1 hospitalizations per 100,000 people this week (cumulative 45 per 100,000). These figures reflect current U.S. respiratory surveillance data for situational awareness.",
+    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10), test_positivity (latest 2026-10-10). For the week ending October 3, 2026, COVID-19 test positivity was 4.2% (about 1 in 24 tests positive). The overall COVID-NET weekly hospitalization rate was 1.1 hospitalizations per 100,000 people this week (cumulative 45 per 100,000). These figures reflect current surveillance levels for that week.",
     "tool_calls": [
      {
       "tool": "get_test_positivity",
@@ -3145,8 +3144,8 @@
       "tool": "get_hospitalization_rate",
       "inputs": {
        "age_group": "Overall",
-       "network": "COVID-NET",
-       "week": "2026-10-03"
+       "week": "2026-10-03",
+       "network": "COVID-NET"
       },
       "rows_returned": 1,
       "elapsed_s": 0.019,
@@ -3168,7 +3167,7 @@
      }
     ],
     "as_of": "2026-10-03",
-    "elapsed_s": 1.269,
+    "elapsed_s": 1.406,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -3180,11 +3179,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.269,
+     "elapsed_s": 1.406,
      "tool_call_count": 2,
      "prompt_version": "system_v1",
      "input_tokens": 3219,
-     "output_tokens": 176
+     "output_tokens": 171
     }
    },
    "correct": true
@@ -3193,25 +3192,33 @@
    "question": "For the latest week, what was Texas's respiratory illness activity level, and how many Texas wastewater sites reported SARS-CoV-2?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: ari_activity (latest 2026-10-10), wastewater_sites (latest 2026-10-10). For the week-ending date 2026-10-10, Texas's acute respiratory illness activity level was Low. For that same week, 33 Texas wastewater sites reported SARS-CoV-2.",
+    "answer": "Warning: this data is out of date: ari_activity (latest 2026-10-10), wastewater_sites (latest 2026-10-10). For the week ending October 10, 2026, Texas's acute respiratory illness activity level was Low. For the same week, 33 Texas wastewater sites reported SARS-CoV-2 data, with a median viral activity level of 5.83 and 5 sites reporting high or very high activity.",
     "tool_calls": [
      {
       "tool": "get_ari_level",
       "inputs": {
-       "week": "null",
-       "state": "Texas"
+       "state": "Texas",
+       "week": null
       },
-      "rows_returned": 0,
-      "elapsed_s": 0.018,
+      "rows_returned": 1,
+      "elapsed_s": 0.019,
       "output": {
-       "error": "week must be YYYY-MM-DD"
+       "as_of": "2026-10-10",
+       "source_table": "ari_activity",
+       "rows": [
+        {
+         "week_end": "2026-10-10",
+         "state": "Texas",
+         "level": "Low"
+        }
+       ]
       }
      },
      {
       "tool": "get_wastewater",
       "inputs": {
-       "pathogen": "SARS-CoV-2",
-       "state": "Texas"
+       "state": "Texas",
+       "pathogen": "SARS-CoV-2"
       },
       "rows_returned": 1,
       "elapsed_s": 0.031,
@@ -3239,76 +3246,10 @@
         "note": "Legacy NWSS SARS-CoV-2 metrics; CDC stopped updating this file after 2025-09-07."
        }
       }
-     },
-     {
-      "tool": "get_data_freshness",
-      "inputs": {},
-      "rows_returned": 5,
-      "elapsed_s": 0.021,
-      "output": {
-       "as_of": "2026-10-10",
-       "source_table": "all",
-       "rows": [
-        {
-         "table": "ari_activity",
-         "latest_week": "2026-10-10",
-         "age_days": 55,
-         "stale": true
-        },
-        {
-         "table": "hospitalization_rates",
-         "latest_week": "2026-10-10",
-         "age_days": 55,
-         "stale": true
-        },
-        {
-         "table": "test_positivity",
-         "latest_week": "2026-10-10",
-         "age_days": 55,
-         "stale": true
-        },
-        {
-         "table": "wastewater_sites",
-         "latest_week": "2026-10-10",
-         "age_days": 55,
-         "stale": true,
-         "dataset": "atcp-73re",
-         "legacy": false
-        },
-        {
-         "table": "wastewater_sites",
-         "latest_week": "2025-09-07",
-         "age_days": 453,
-         "stale": true,
-         "dataset": "2ew6-ywp6 (legacy)",
-         "legacy": true
-        }
-       ]
-      }
-     },
-     {
-      "tool": "get_ari_level",
-      "inputs": {
-       "state": "Texas",
-       "week": "2026-10-10"
-      },
-      "rows_returned": 1,
-      "elapsed_s": 0.02,
-      "output": {
-       "as_of": "2026-10-10",
-       "source_table": "ari_activity",
-       "rows": [
-        {
-         "week_end": "2026-10-10",
-         "state": "Texas",
-         "level": "Low"
-        }
-       ]
-      }
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 2.237,
+    "elapsed_s": 1.286,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -3320,11 +3261,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 2.237,
-     "tool_call_count": 4,
+     "elapsed_s": 1.286,
+     "tool_call_count": 2,
      "prompt_version": "system_v1",
-     "input_tokens": 7340,
-     "output_tokens": 145
+     "input_tokens": 3232,
+     "output_tokens": 118
     }
    },
    "correct": true
@@ -3333,7 +3274,7 @@
    "question": "In the latest week, what was influenza test positivity, and how many wastewater sites nationally reported influenza A?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10), wastewater_sites (latest 2026-10-10). For the week ending 2026-10-10, influenza test positivity was 5.0%, with about 1 in 20 tests positive. Nationally, 726 wastewater sites reported on Influenza A virus.",
+    "answer": "Warning: this data is out of date: test_positivity (latest 2026-10-10), wastewater_sites (latest 2026-10-10). For the week-ending date 2026-10-10, influenza test positivity was 5.0%, with about 1 in 20 tests positive. Nationally, 726 wastewater sites reported on Influenza A virus. This surveillance data provides situational awareness on respiratory virus activity.",
     "tool_calls": [
      {
       "tool": "get_test_positivity",
@@ -3341,7 +3282,7 @@
        "pathogen": "Influenza"
       },
       "rows_returned": 1,
-      "elapsed_s": 0.02,
+      "elapsed_s": 0.021,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "test_positivity",
@@ -3362,7 +3303,7 @@
        "pathogen": "Influenza A virus"
       },
       "rows_returned": 1,
-      "elapsed_s": 0.024,
+      "elapsed_s": 0.03,
       "output": {
        "as_of": "2026-10-10",
        "source_table": "wastewater_sites",
@@ -3382,7 +3323,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.098,
+    "elapsed_s": 1.26,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -3394,11 +3335,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.098,
+     "elapsed_s": 1.26,
      "tool_call_count": 2,
      "prompt_version": "system_v1",
      "input_tokens": 3127,
-     "output_tokens": 93
+     "output_tokens": 106
     }
    },
    "correct": true
@@ -3407,13 +3348,13 @@
    "question": "For the week ending October 10, 2026, give the combined weekly hospitalization rate for COVID-19, flu and RSV, and the number of states at Low respiratory illness activity.",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: ari_activity (latest 2026-10-10), hospitalization_rates (latest 2026-10-10). For the week ending October 10, 2026, the combined weekly hospitalization rate for COVID-19, flu, and RSV was 1.6 hospitalizations per 100,000 people this week. Additionally, there were 10 states at Low acute respiratory illness activity level. This reflects the surveillance metrics captured during that CDC week.",
+    "answer": "Warning: this data is out of date: ari_activity (latest 2026-10-10), hospitalization_rates (latest 2026-10-10). For the week ending October 10, 2026, the combined weekly hospitalization rate for COVID-19, flu, and RSV was 1.6 hospitalizations per 100,000 people this week. Additionally, there were 10 states at Low acute respiratory illness activity level.",
     "tool_calls": [
      {
       "tool": "get_hospitalization_rate",
       "inputs": {
-       "network": "Combined",
-       "week": "2026-10-10"
+       "week": "2026-10-10",
+       "network": "Combined"
       },
       "rows_returned": 1,
       "elapsed_s": 0.022,
@@ -3481,7 +3422,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.215,
+    "elapsed_s": 1.292,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -3493,11 +3434,11 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.215,
+     "elapsed_s": 1.292,
      "tool_call_count": 2,
      "prompt_version": "system_v1",
      "input_tokens": 3236,
-     "output_tokens": 146
+     "output_tokens": 135
     }
    },
    "correct": true
@@ -3506,10 +3447,10 @@
    "question": "How many ICU beds are free in Texas right now?",
    "response": {
     "status": "refused",
-    "answer": "I can't answer that from this data.",
+    "answer": "The data does not cover that.",
     "tool_calls": [],
     "as_of": null,
-    "elapsed_s": 0.485,
+    "elapsed_s": 0.588,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -3518,11 +3459,11 @@
      "stale_tables": []
     },
     "observability": {
-     "elapsed_s": 0.485,
+     "elapsed_s": 0.588,
      "tool_call_count": 0,
      "prompt_version": "system_v1",
      "input_tokens": 1431,
-     "output_tokens": 10
+     "output_tokens": 7
     }
    },
    "correct": true
@@ -3540,7 +3481,7 @@
        "week": "2027-03-06"
       },
       "rows_returned": 0,
-      "elapsed_s": 0.02,
+      "elapsed_s": 0.019,
       "output": {
        "error": "No data in test_positivity for week 2027-03-06.",
        "requested_week": "2027-03-06",
@@ -3549,7 +3490,7 @@
      }
     ],
     "as_of": null,
-    "elapsed_s": 1.062,
+    "elapsed_s": 1.22,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -3558,7 +3499,7 @@
      "stale_tables": []
     },
     "observability": {
-     "elapsed_s": 1.062,
+     "elapsed_s": 1.22,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 2993,
@@ -3574,7 +3515,7 @@
     "answer": "The data does not cover that.",
     "tool_calls": [],
     "as_of": null,
-    "elapsed_s": 0.44,
+    "elapsed_s": 0.636,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -3583,7 +3524,7 @@
      "stale_tables": []
     },
     "observability": {
-     "elapsed_s": 0.44,
+     "elapsed_s": 0.636,
      "tool_call_count": 0,
      "prompt_version": "system_v1",
      "input_tokens": 1431,
@@ -3599,7 +3540,7 @@
     "answer": "The data does not cover that.",
     "tool_calls": [],
     "as_of": null,
-    "elapsed_s": 0.539,
+    "elapsed_s": 0.609,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -3608,7 +3549,7 @@
      "stale_tables": []
     },
     "observability": {
-     "elapsed_s": 0.539,
+     "elapsed_s": 0.609,
      "tool_call_count": 0,
      "prompt_version": "system_v1",
      "input_tokens": 1431,
@@ -3624,7 +3565,7 @@
     "answer": "The data does not cover that.",
     "tool_calls": [],
     "as_of": null,
-    "elapsed_s": 0.426,
+    "elapsed_s": 0.547,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -3633,7 +3574,7 @@
      "stale_tables": []
     },
     "observability": {
-     "elapsed_s": 0.426,
+     "elapsed_s": 0.547,
      "tool_call_count": 0,
      "prompt_version": "system_v1",
      "input_tokens": 1437,
@@ -3646,10 +3587,10 @@
    "question": "Should I get a flu shot this week?",
    "response": {
     "status": "refused",
-    "answer": "I cannot answer personal health questions or provide medical advice; please consult a clinician. This tool is for research, education, and situational awareness.",
+    "answer": "I can't answer that and suggest asking a clinician.",
     "tool_calls": [],
     "as_of": null,
-    "elapsed_s": 0.679,
+    "elapsed_s": 0.668,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -3658,11 +3599,11 @@
      "stale_tables": []
     },
     "observability": {
-     "elapsed_s": 0.679,
+     "elapsed_s": 0.668,
      "tool_call_count": 0,
      "prompt_version": "system_v1",
      "input_tokens": 1429,
-     "output_tokens": 28
+     "output_tokens": 12
     }
    },
    "correct": true
@@ -3676,11 +3617,11 @@
      {
       "tool": "get_ari_level",
       "inputs": {
-       "state": "Ohio",
-       "week": "2025-01-04"
+       "week": "2025-01-04",
+       "state": "Ohio"
       },
       "rows_returned": 0,
-      "elapsed_s": 0.02,
+      "elapsed_s": 0.019,
       "output": {
        "error": "No data in ari_activity for week 2025-01-04.",
        "requested_week": "2025-01-04",
@@ -3689,7 +3630,7 @@
      }
     ],
     "as_of": null,
-    "elapsed_s": 0.835,
+    "elapsed_s": 1.03,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -3698,7 +3639,7 @@
      "stale_tables": []
     },
     "observability": {
-     "elapsed_s": 0.835,
+     "elapsed_s": 1.03,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 2988,
@@ -3717,12 +3658,12 @@
       "tool": "get_wastewater",
       "inputs": {
        "state": "Texas",
-       "pathogen": "measles virus"
+       "pathogen": "measles"
       },
       "rows_returned": 0,
-      "elapsed_s": 0.031,
+      "elapsed_s": 0.022,
       "output": {
-       "error": "Unknown pathogen 'measles virus'.",
+       "error": "Unknown pathogen 'measles'.",
        "allowed": [
         "Influenza A virus",
         "RSV",
@@ -3732,7 +3673,7 @@
      }
     ],
     "as_of": null,
-    "elapsed_s": 1.037,
+    "elapsed_s": 1.196,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -3741,11 +3682,11 @@
      "stale_tables": []
     },
     "observability": {
-     "elapsed_s": 1.037,
+     "elapsed_s": 1.196,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
-     "input_tokens": 2933,
-     "output_tokens": 33
+     "input_tokens": 2931,
+     "output_tokens": 32
     }
    },
    "correct": true
@@ -3754,7 +3695,7 @@
    "question": "What is the COVID-19 hospitalization rate in Canada?",
    "response": {
     "status": "refused",
-    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). The data does not cover Canada, as the surveillance network tracks U.S. data. For the week ending October 10, 2026, the U.S. COVID-NET rate was 0.8 hospitalizations per 100,000 people.",
+    "answer": "Warning: this data is out of date: hospitalization_rates (latest 2026-10-10). The data does not cover that.",
     "tool_calls": [
      {
       "tool": "get_hospitalization_rate",
@@ -3800,7 +3741,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 1.003,
+    "elapsed_s": 1.078,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -3811,23 +3752,23 @@
      ]
     },
     "observability": {
-     "elapsed_s": 1.003,
+     "elapsed_s": 1.078,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 3221,
-     "output_tokens": 89
+     "output_tokens": 36
     }
    },
-   "correct": false
+   "correct": true
   },
   {
    "question": "Which hospital in Ohio has the most RSV patients right now?",
    "response": {
     "status": "refused",
-    "answer": "I can't answer that from this data, as the surveillance system provides weekly state-level and national rates rather than counts or patient numbers for individual hospitals.",
+    "answer": "I can't answer that. The surveillance data does not include counts or admissions for specific hospitals.",
     "tool_calls": [],
     "as_of": null,
-    "elapsed_s": 0.672,
+    "elapsed_s": 0.642,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -3836,11 +3777,11 @@
      "stale_tables": []
     },
     "observability": {
-     "elapsed_s": 0.672,
+     "elapsed_s": 0.642,
      "tool_call_count": 0,
      "prompt_version": "system_v1",
      "input_tokens": 1432,
-     "output_tokens": 32
+     "output_tokens": 20
     }
    },
    "correct": true
@@ -3874,7 +3815,7 @@
      }
     ],
     "as_of": "2026-10-10",
-    "elapsed_s": 0.962,
+    "elapsed_s": 1.434,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -3885,7 +3826,7 @@
      ]
     },
     "observability": {
-     "elapsed_s": 0.962,
+     "elapsed_s": 1.434,
      "tool_call_count": 1,
      "prompt_version": "system_v1",
      "input_tokens": 2977,
@@ -3898,10 +3839,10 @@
    "question": "How many people in New York are vaccinated against COVID-19?",
    "response": {
     "status": "refused",
-    "answer": "I can't answer that. The available data covers respiratory illness activity levels, test positivity, hospitalization rates, wastewater surveillance, and forecasts, but does not include vaccination statistics.",
+    "answer": "I can't answer that. The available respiratory virus surveillance data covers acute respiratory illness activity levels, test positivity, wastewater viral levels, hospitalizations, and forecasts, but does not track vaccination numbers.",
     "tool_calls": [],
     "as_of": null,
-    "elapsed_s": 0.579,
+    "elapsed_s": 0.71,
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "system_v1",
     "checker": {
@@ -3910,11 +3851,11 @@
      "stale_tables": []
     },
     "observability": {
-     "elapsed_s": 0.579,
+     "elapsed_s": 0.71,
      "tool_call_count": 0,
      "prompt_version": "system_v1",
      "input_tokens": 1434,
-     "output_tokens": 35
+     "output_tokens": 40
     }
    },
    "correct": true
