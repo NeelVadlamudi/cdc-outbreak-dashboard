@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T22:49:03Z",
+  "generated_at": "2026-12-08T21:21:10Z",
   "run": {
     "result": "success",
-    "started_at": "2026-12-07T22:48:33Z",
-    "finished_at": "2026-12-07T22:49:03Z",
-    "url": "https://github.com/NeelVadlamudi/cdc-outbreak-dashboard/actions/runs/47937787602",
-    "commit": "5c983598b4827a14b21b6ba1569d3ee55c22ab58",
+    "started_at": "2026-12-08T21:20:42Z",
+    "finished_at": "2026-12-08T21:21:10Z",
+    "url": "https://github.com/NeelVadlamudi/cdc-outbreak-dashboard/actions/runs/48163887332",
+    "commit": "cea7a70c54c01cd9563be70196a82b9045bbb53a",
     "steps": {
       "refresh": "success",
       "release": "success",
@@ -37,7 +37,7 @@
         "dataset": null,
         "legacy": null,
         "latest_week": "2026-11-28",
-        "age_days": 9,
+        "age_days": 10,
         "stale": false
       },
       {
@@ -45,7 +45,7 @@
         "dataset": null,
         "legacy": null,
         "latest_week": "2026-11-28",
-        "age_days": 9,
+        "age_days": 10,
         "stale": false
       },
       {
@@ -53,7 +53,7 @@
         "dataset": null,
         "legacy": null,
         "latest_week": "2026-11-28",
-        "age_days": 9,
+        "age_days": 10,
         "stale": false
       },
       {
@@ -61,7 +61,7 @@
         "dataset": "atcp-73re",
         "legacy": false,
         "latest_week": "2026-11-28",
-        "age_days": 9,
+        "age_days": 10,
         "stale": false
       },
       {
