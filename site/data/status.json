@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T00:06:25Z",
+  "generated_at": "2026-12-11T02:37:40Z",
   "run": {
     "result": "success",
-    "started_at": "2026-12-10T00:03:20Z",
-    "finished_at": "2026-12-10T00:06:25Z",
-    "url": "https://github.com/NeelVadlamudi/cdc-outbreak-dashboard/actions/runs/48435999342",
-    "commit": "32e4027511125e3c59fbf32515fae58bc02aabab",
+    "started_at": "2026-12-11T02:35:08Z",
+    "finished_at": "2026-12-11T02:37:40Z",
+    "url": "https://github.com/NeelVadlamudi/cdc-outbreak-dashboard/actions/runs/48699108687",
+    "commit": "1b93bfa9277ad7ed57b2dc437c2513c0d9853ab6",
     "steps": {
       "refresh": "success",
       "release": "success",
@@ -16,7 +16,7 @@
   },
   "eval": {
     "model": "gemini-3.5-flash-lite",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "question_set": "cdc-q60-v1",
     "summary": {
       "question_set": "cdc-q60-v1",
@@ -26,8 +26,8 @@
       "correct_refusals": 91.7,
       "false_refusals": 6.2,
       "grounded_answers": 100.0,
-      "median_s": 1.23,
-      "p95_s": 1.71,
+      "median_s": 1.24,
+      "p95_s": 1.54,
       "median_input_tokens": null,
       "median_output_tokens": null
     },
@@ -51,7 +51,7 @@
     "drops": []
   },
   "backtest": {
-    "run_at": "2026-12-10T00:04:39Z",
+    "run_at": "2026-12-11T02:36:13Z",
     "data_through": "2026-11-28",
     "notes": [
       "LSTM on COVID-NET does not beat last week's value at any horizon.",
@@ -72,7 +72,7 @@
         "dataset": null,
         "legacy": null,
         "latest_week": "2026-11-28",
-        "age_days": 12,
+        "age_days": 13,
         "stale": false
       },
       {
@@ -80,7 +80,7 @@
         "dataset": null,
         "legacy": null,
         "latest_week": "2026-11-28",
-        "age_days": 12,
+        "age_days": 13,
         "stale": false
       },
       {
@@ -88,7 +88,7 @@
         "dataset": null,
         "legacy": null,
         "latest_week": "2026-11-28",
-        "age_days": 12,
+        "age_days": 13,
         "stale": false
       },
       {
@@ -96,7 +96,7 @@
         "dataset": "atcp-73re",
         "legacy": false,
         "latest_week": "2026-11-28",
-        "age_days": 12,
+        "age_days": 13,
         "stale": false
       },
       {
