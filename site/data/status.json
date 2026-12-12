@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T02:37:40Z",
+  "generated_at": "2026-12-12T02:29:10Z",
   "run": {
     "result": "success",
-    "started_at": "2026-12-11T02:35:08Z",
-    "finished_at": "2026-12-11T02:37:40Z",
-    "url": "https://github.com/NeelVadlamudi/cdc-outbreak-dashboard/actions/runs/48699108687",
-    "commit": "1b93bfa9277ad7ed57b2dc437c2513c0d9853ab6",
+    "started_at": "2026-12-12T02:27:08Z",
+    "finished_at": "2026-12-12T02:29:10Z",
+    "url": "https://github.com/NeelVadlamudi/cdc-outbreak-dashboard/actions/runs/48919017941",
+    "commit": "c530b2b402787aac890ab670fba78a21517e70ef",
     "steps": {
       "refresh": "success",
       "release": "success",
@@ -16,7 +16,7 @@
   },
   "eval": {
     "model": "gemini-3.5-flash-lite",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "question_set": "cdc-q60-v1",
     "summary": {
       "question_set": "cdc-q60-v1",
@@ -26,8 +26,8 @@
       "correct_refusals": 91.7,
       "false_refusals": 6.2,
       "grounded_answers": 100.0,
-      "median_s": 1.24,
-      "p95_s": 1.54,
+      "median_s": 1.22,
+      "p95_s": 1.91,
       "median_input_tokens": null,
       "median_output_tokens": null
     },
@@ -51,8 +51,8 @@
     "drops": []
   },
   "backtest": {
-    "run_at": "2026-12-11T02:36:13Z",
-    "data_through": "2026-11-28",
+    "run_at": "2026-12-12T02:27:48Z",
+    "data_through": "2026-12-05",
     "notes": [
       "LSTM on COVID-NET does not beat last week's value at any horizon.",
       "XGBoost on COVID-NET does not beat last week's value at any horizon.",
@@ -61,7 +61,7 @@
       "LSTM on RSV-NET does not beat last week's value at any horizon.",
       "XGBoost on RSV-NET does not beat last week's value at any horizon.",
       "LSTM on Combined does not beat last week's value at any horizon.",
-      "XGBoost on Combined beats last week's value only at h3."
+      "XGBoost on Combined beats last week's value only at h1, h2, h3."
     ]
   },
   "freshness": {
@@ -71,32 +71,32 @@
         "table": "ari_activity",
         "dataset": null,
         "legacy": null,
-        "latest_week": "2026-11-28",
-        "age_days": 13,
+        "latest_week": "2026-12-05",
+        "age_days": 7,
         "stale": false
       },
       {
         "table": "hospitalization_rates",
         "dataset": null,
         "legacy": null,
-        "latest_week": "2026-11-28",
-        "age_days": 13,
+        "latest_week": "2026-12-05",
+        "age_days": 7,
         "stale": false
       },
       {
         "table": "test_positivity",
         "dataset": null,
         "legacy": null,
-        "latest_week": "2026-11-28",
-        "age_days": 13,
+        "latest_week": "2026-12-05",
+        "age_days": 7,
         "stale": false
       },
       {
         "table": "wastewater_sites",
         "dataset": "atcp-73re",
         "legacy": false,
-        "latest_week": "2026-11-28",
-        "age_days": 13,
+        "latest_week": "2026-12-05",
+        "age_days": 7,
         "stale": false
       },
       {
