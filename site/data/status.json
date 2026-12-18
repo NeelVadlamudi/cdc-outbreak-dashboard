@@ -1,55 +1,20 @@
 {
-  "generated_at": "2026-12-18T00:33:19Z",
+  "generated_at": "2026-12-18T15:45:08Z",
   "run": {
     "result": "success",
-    "started_at": "2026-12-18T00:30:56Z",
-    "finished_at": "2026-12-18T00:33:19Z",
-    "url": "https://github.com/NeelVadlamudi/cdc-outbreak-dashboard/actions/runs/50192802168",
-    "commit": "cf6b214efc1a623d3e3a140a1a03e6acd01f5165",
+    "started_at": "2026-12-18T15:44:45Z",
+    "finished_at": "2026-12-18T15:45:08Z",
+    "url": "https://github.com/NeelVadlamudi/cdc-outbreak-dashboard/actions/runs/50329745128",
+    "commit": "3e664fe9261e574c733d79d892c5378cf8572ee3",
     "steps": {
       "refresh": "success",
       "release": "success",
-      "backtest": "success",
+      "backtest": "skipped",
       "dashboard": "success",
-      "eval": "success"
+      "eval": "skipped"
     }
   },
-  "eval": {
-    "model": "gemini-3.5-flash-lite",
-    "date": "2026-12-18",
-    "question_set": "cdc-q60-v1",
-    "summary": {
-      "question_set": "cdc-q60-v1",
-      "questions": 60,
-      "numeric_accuracy": 93.8,
-      "tool_choice": 100.0,
-      "correct_refusals": 91.7,
-      "false_refusals": 4.2,
-      "grounded_answers": 100.0,
-      "median_s": 1.08,
-      "p95_s": 1.33,
-      "median_input_tokens": null,
-      "median_output_tokens": null
-    },
-    "baseline": {
-      "date": "2026-10-20",
-      "model": "gemini-3.5-flash-lite",
-      "summary": {
-        "question_set": "cdc-q60-v1",
-        "questions": 60,
-        "numeric_accuracy": 91.7,
-        "tool_choice": 100.0,
-        "correct_refusals": 75.0,
-        "false_refusals": 6.2,
-        "grounded_answers": 100.0,
-        "median_s": 1.8,
-        "p95_s": 2.48,
-        "median_input_tokens": null,
-        "median_output_tokens": null
-      }
-    },
-    "drops": []
-  },
+  "eval": null,
   "backtest": {
     "run_at": "2026-12-18T00:31:59Z",
     "data_through": "2026-12-05",
@@ -79,8 +44,8 @@
         "table": "hospitalization_rates",
         "dataset": null,
         "legacy": null,
-        "latest_week": "2026-12-05",
-        "age_days": 13,
+        "latest_week": "2026-12-12",
+        "age_days": 6,
         "stale": false
       },
       {
