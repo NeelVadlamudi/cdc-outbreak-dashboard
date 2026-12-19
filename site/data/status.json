@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T00:28:54Z",
+  "generated_at": "2026-12-19T15:00:50Z",
   "run": {
     "result": "success",
-    "started_at": "2026-12-19T00:26:56Z",
-    "finished_at": "2026-12-19T00:28:54Z",
-    "url": "https://github.com/NeelVadlamudi/cdc-outbreak-dashboard/actions/runs/50417966308",
-    "commit": "bb4b79285ca47f723fa8d36fe5784c3e3f241443",
+    "started_at": "2026-12-19T14:58:31Z",
+    "finished_at": "2026-12-19T15:00:50Z",
+    "url": "https://github.com/NeelVadlamudi/cdc-outbreak-dashboard/actions/runs/50501811679",
+    "commit": "880e2089eef84473fd33420bee874b43cb9fa107",
     "steps": {
       "refresh": "success",
       "release": "success",
@@ -21,13 +21,13 @@
     "summary": {
       "question_set": "cdc-q60-v1",
       "questions": 60,
-      "numeric_accuracy": 91.7,
+      "numeric_accuracy": 95.8,
       "tool_choice": 100.0,
-      "correct_refusals": 91.7,
-      "false_refusals": 6.2,
+      "correct_refusals": 100.0,
+      "false_refusals": 4.2,
       "grounded_answers": 100.0,
-      "median_s": 1.1,
-      "p95_s": 1.64,
+      "median_s": 1.15,
+      "p95_s": 1.37,
       "median_input_tokens": null,
       "median_output_tokens": null
     },
@@ -51,7 +51,7 @@
     "drops": []
   },
   "backtest": {
-    "run_at": "2026-12-19T00:27:39Z",
+    "run_at": "2026-12-19T14:59:31Z",
     "data_through": "2026-12-12",
     "notes": [
       "LSTM on COVID-NET does not beat last week's value at any horizon.",
