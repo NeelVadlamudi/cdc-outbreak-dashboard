@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-18T00:33:18Z",
+  "run_at": "2026-12-19T00:28:54Z",
   "runs": [
     {
       "model": "gemini-3.5-flash-lite",
@@ -1035,6 +1035,23 @@
         "grounded_answers": 100.0,
         "median_s": 1.08,
         "p95_s": 1.33,
+        "median_input_tokens": null,
+        "median_output_tokens": null
+      }
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "date": "2026-12-19",
+      "summary": {
+        "question_set": "cdc-q60-v1",
+        "questions": 60,
+        "numeric_accuracy": 91.7,
+        "tool_choice": 100.0,
+        "correct_refusals": 91.7,
+        "false_refusals": 6.2,
+        "grounded_answers": 100.0,
+        "median_s": 1.1,
+        "p95_s": 1.64,
         "median_input_tokens": null,
         "median_output_tokens": null
       }

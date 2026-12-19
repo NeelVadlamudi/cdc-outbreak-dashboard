@@ -1,17 +1,16 @@
 {
-  "run_at": "2026-12-18T00:31:59Z",
+  "run_at": "2026-12-19T00:27:39Z",
   "target": "Weekly RESP-NET hospitalization rate, overall population, 1-4 weeks ahead",
   "mae_unit": "rate per 100,000",
   "n_origins": 12,
-  "data_through": "2026-12-05",
+  "data_through": "2026-12-12",
   "coverage_note": "Share of actual values inside the app's band (validation MAE times a growth factor).",
   "series": {
     "COVID-NET": {
-      "weeks": 171,
+      "weeks": 172,
       "first_week": "2023-09-02",
-      "last_week": "2026-12-05",
+      "last_week": "2026-12-12",
       "origins": [
-        "2026-08-22",
         "2026-08-29",
         "2026-09-05",
         "2026-09-12",
@@ -22,15 +21,15 @@
         "2026-10-17",
         "2026-10-24",
         "2026-10-31",
-        "2026-11-07"
+        "2026-11-07",
+        "2026-11-14"
       ]
     },
     "FluSurv-NET": {
-      "weeks": 145,
+      "weeks": 146,
       "first_week": "2023-10-07",
-      "last_week": "2026-12-05",
+      "last_week": "2026-12-12",
       "origins": [
-        "2026-08-22",
         "2026-08-29",
         "2026-09-05",
         "2026-09-12",
@@ -41,15 +40,15 @@
         "2026-10-17",
         "2026-10-24",
         "2026-10-31",
-        "2026-11-07"
+        "2026-11-07",
+        "2026-11-14"
       ]
     },
     "RSV-NET": {
-      "weeks": 171,
+      "weeks": 172,
       "first_week": "2023-09-02",
-      "last_week": "2026-12-05",
+      "last_week": "2026-12-12",
       "origins": [
-        "2026-08-22",
         "2026-08-29",
         "2026-09-05",
         "2026-09-12",
@@ -60,15 +59,15 @@
         "2026-10-17",
         "2026-10-24",
         "2026-10-31",
-        "2026-11-07"
+        "2026-11-07",
+        "2026-11-14"
       ]
     },
     "Combined": {
-      "weeks": 171,
+      "weeks": 172,
       "first_week": "2023-09-02",
-      "last_week": "2026-12-05",
+      "last_week": "2026-12-12",
       "origins": [
-        "2026-08-22",
         "2026-08-29",
         "2026-09-05",
         "2026-09-12",
@@ -79,7 +78,8 @@
         "2026-10-17",
         "2026-10-24",
         "2026-10-31",
-        "2026-11-07"
+        "2026-11-07",
+        "2026-11-14"
       ]
     }
   },
@@ -89,27 +89,27 @@
       "horizons": [
         {
           "h": 1,
-          "mae": 0.44,
-          "wmape": 0.361,
+          "mae": 0.427,
+          "wmape": 0.328,
           "coverage": 0.083
         },
         {
           "h": 2,
-          "mae": 0.527,
-          "wmape": 0.408,
+          "mae": 0.508,
+          "wmape": 0.367,
           "coverage": 0.167
         },
         {
           "h": 3,
-          "mae": 0.599,
-          "wmape": 0.438,
+          "mae": 0.631,
+          "wmape": 0.42,
           "coverage": 0.083
         },
         {
           "h": 4,
-          "mae": 0.693,
-          "wmape": 0.483,
-          "coverage": 0.083
+          "mae": 0.691,
+          "wmape": 0.446,
+          "coverage": 0.167
         }
       ]
     },
@@ -118,26 +118,26 @@
       "horizons": [
         {
           "h": 1,
-          "mae": 0.205,
-          "wmape": 0.168,
+          "mae": 0.185,
+          "wmape": 0.142,
           "coverage": 1.0
         },
         {
           "h": 2,
-          "mae": 0.305,
-          "wmape": 0.236,
+          "mae": 0.287,
+          "wmape": 0.208,
           "coverage": 0.917
         },
         {
           "h": 3,
-          "mae": 0.423,
-          "wmape": 0.31,
-          "coverage": 0.75
+          "mae": 0.334,
+          "wmape": 0.223,
+          "coverage": 0.833
         },
         {
           "h": 4,
-          "mae": 0.456,
-          "wmape": 0.318,
+          "mae": 0.433,
+          "wmape": 0.279,
           "coverage": 0.917
         }
       ]
@@ -148,25 +148,25 @@
         {
           "h": 1,
           "mae": 0.1,
-          "wmape": 0.082,
+          "wmape": 0.077,
           "coverage": null
         },
         {
           "h": 2,
-          "mae": 0.158,
-          "wmape": 0.123,
+          "mae": 0.167,
+          "wmape": 0.12,
           "coverage": null
         },
         {
           "h": 3,
-          "mae": 0.233,
-          "wmape": 0.171,
+          "mae": 0.283,
+          "wmape": 0.189,
           "coverage": null
         },
         {
           "h": 4,
-          "mae": 0.3,
-          "wmape": 0.209,
+          "mae": 0.333,
+          "wmape": 0.215,
           "coverage": null
         }
       ]
@@ -176,27 +176,27 @@
       "horizons": [
         {
           "h": 1,
-          "mae": 0.769,
-          "wmape": 0.549,
+          "mae": 0.836,
+          "wmape": 0.482,
           "coverage": 0.083
         },
         {
           "h": 2,
-          "mae": 1.086,
-          "wmape": 0.63,
-          "coverage": 0.083
+          "mae": 1.165,
+          "wmape": 0.54,
+          "coverage": 0.0
         },
         {
           "h": 3,
-          "mae": 1.268,
-          "wmape": 0.599,
+          "mae": 1.415,
+          "wmape": 0.539,
           "coverage": 0.0
         },
         {
           "h": 4,
-          "mae": 1.366,
-          "wmape": 0.559,
-          "coverage": 0.0
+          "mae": 1.516,
+          "wmape": 0.523,
+          "coverage": 0.083
         }
       ]
     },
@@ -205,27 +205,27 @@
       "horizons": [
         {
           "h": 1,
-          "mae": 0.29,
-          "wmape": 0.207,
-          "coverage": 0.583
+          "mae": 0.353,
+          "wmape": 0.204,
+          "coverage": 0.5
         },
         {
           "h": 2,
-          "mae": 0.73,
-          "wmape": 0.423,
-          "coverage": 0.333
+          "mae": 0.871,
+          "wmape": 0.404,
+          "coverage": 0.25
         },
         {
           "h": 3,
-          "mae": 1.218,
-          "wmape": 0.575,
-          "coverage": 0.167
+          "mae": 1.475,
+          "wmape": 0.562,
+          "coverage": 0.083
         },
         {
           "h": 4,
-          "mae": 1.688,
-          "wmape": 0.692,
-          "coverage": 0.083
+          "mae": 1.917,
+          "wmape": 0.661,
+          "coverage": 0.0
         }
       ]
     },
@@ -234,26 +234,26 @@
       "horizons": [
         {
           "h": 1,
-          "mae": 0.275,
-          "wmape": 0.196,
+          "mae": 0.333,
+          "wmape": 0.192,
           "coverage": null
         },
         {
           "h": 2,
-          "mae": 0.6,
-          "wmape": 0.348,
+          "mae": 0.758,
+          "wmape": 0.351,
           "coverage": null
         },
         {
           "h": 3,
-          "mae": 0.992,
-          "wmape": 0.469,
+          "mae": 1.225,
+          "wmape": 0.467,
           "coverage": null
         },
         {
           "h": 4,
-          "mae": 1.317,
-          "wmape": 0.539,
+          "mae": 1.5,
+          "wmape": 0.517,
           "coverage": null
         }
       ]
@@ -263,27 +263,27 @@
       "horizons": [
         {
           "h": 1,
-          "mae": 0.085,
-          "wmape": 0.854,
-          "coverage": 0.917
+          "mae": 0.107,
+          "wmape": 0.804,
+          "coverage": 0.833
         },
         {
           "h": 2,
-          "mae": 0.129,
-          "wmape": 0.964,
-          "coverage": 0.917
+          "mae": 0.163,
+          "wmape": 0.929,
+          "coverage": 0.833
         },
         {
           "h": 3,
-          "mae": 0.152,
-          "wmape": 0.869,
-          "coverage": 0.833
+          "mae": 0.198,
+          "wmape": 0.914,
+          "coverage": 0.75
         },
         {
           "h": 4,
-          "mae": 0.194,
-          "wmape": 0.929,
-          "coverage": 0.833
+          "mae": 0.246,
+          "wmape": 0.894,
+          "coverage": 0.75
         }
       ]
     },
@@ -293,26 +293,26 @@
         {
           "h": 1,
           "mae": 0.064,
-          "wmape": 0.645,
+          "wmape": 0.477,
           "coverage": 0.583
         },
         {
           "h": 2,
-          "mae": 0.122,
-          "wmape": 0.911,
+          "mae": 0.119,
+          "wmape": 0.682,
           "coverage": 0.333
         },
         {
           "h": 3,
-          "mae": 0.146,
-          "wmape": 0.832,
-          "coverage": 0.417
+          "mae": 0.16,
+          "wmape": 0.736,
+          "coverage": 0.333
         },
         {
           "h": 4,
-          "mae": 0.166,
-          "wmape": 0.799,
-          "coverage": 0.417
+          "mae": 0.186,
+          "wmape": 0.676,
+          "coverage": 0.333
         }
       ]
     },
@@ -321,26 +321,26 @@
       "horizons": [
         {
           "h": 1,
-          "mae": 0.042,
-          "wmape": 0.417,
+          "mae": 0.05,
+          "wmape": 0.375,
           "coverage": null
         },
         {
           "h": 2,
-          "mae": 0.075,
-          "wmape": 0.563,
+          "mae": 0.092,
+          "wmape": 0.524,
           "coverage": null
         },
         {
           "h": 3,
-          "mae": 0.1,
-          "wmape": 0.571,
+          "mae": 0.117,
+          "wmape": 0.538,
           "coverage": null
         },
         {
           "h": 4,
-          "mae": 0.133,
-          "wmape": 0.64,
+          "mae": 0.175,
+          "wmape": 0.636,
           "coverage": null
         }
       ]
@@ -350,27 +350,27 @@
       "horizons": [
         {
           "h": 1,
-          "mae": 1.09,
-          "wmape": 0.401,
-          "coverage": 0.583
+          "mae": 1.147,
+          "wmape": 0.362,
+          "coverage": 0.5
         },
         {
           "h": 2,
-          "mae": 1.401,
-          "wmape": 0.444,
+          "mae": 1.345,
+          "wmape": 0.362,
           "coverage": 0.417
         },
         {
           "h": 3,
-          "mae": 1.653,
-          "wmape": 0.451,
-          "coverage": 0.583
+          "mae": 1.531,
+          "wmape": 0.353,
+          "coverage": 0.667
         },
         {
           "h": 4,
-          "mae": 2.197,
-          "wmape": 0.537,
-          "coverage": 0.417
+          "mae": 2.253,
+          "wmape": 0.476,
+          "coverage": 0.333
         }
       ]
     },
@@ -379,27 +379,27 @@
       "horizons": [
         {
           "h": 1,
-          "mae": 0.314,
-          "wmape": 0.116,
+          "mae": 0.304,
+          "wmape": 0.096,
           "coverage": 0.833
         },
         {
           "h": 2,
-          "mae": 0.725,
-          "wmape": 0.23,
+          "mae": 0.728,
+          "wmape": 0.196,
           "coverage": 0.417
         },
         {
           "h": 3,
-          "mae": 1.202,
-          "wmape": 0.328,
-          "coverage": 0.333
+          "mae": 1.206,
+          "wmape": 0.278,
+          "coverage": 0.167
         },
         {
           "h": 4,
-          "mae": 1.87,
-          "wmape": 0.457,
-          "coverage": 0.333
+          "mae": 1.935,
+          "wmape": 0.409,
+          "coverage": 0.167
         }
       ]
     },
@@ -408,26 +408,26 @@
       "horizons": [
         {
           "h": 1,
-          "mae": 0.383,
-          "wmape": 0.141,
+          "mae": 0.45,
+          "wmape": 0.142,
           "coverage": null
         },
         {
           "h": 2,
-          "mae": 0.825,
-          "wmape": 0.261,
+          "mae": 1.0,
+          "wmape": 0.269,
           "coverage": null
         },
         {
           "h": 3,
-          "mae": 1.333,
-          "wmape": 0.364,
+          "mae": 1.625,
+          "wmape": 0.374,
           "coverage": null
         },
         {
           "h": 4,
-          "mae": 1.758,
-          "wmape": 0.43,
+          "mae": 2.017,
+          "wmape": 0.426,
           "coverage": null
         }
       ]
@@ -440,7 +440,7 @@
     "XGBoost on FluSurv-NET does not beat last week's value at any horizon.",
     "LSTM on RSV-NET does not beat last week's value at any horizon.",
     "XGBoost on RSV-NET does not beat last week's value at any horizon.",
-    "LSTM on Combined does not beat last week's value at any horizon.",
-    "XGBoost on Combined beats last week's value only at h1, h2, h3."
+    "LSTM on Combined beats last week's value only at h3.",
+    "XGBoost on Combined beats last week's value at every horizon."
   ]
 }

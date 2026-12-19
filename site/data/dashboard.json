@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-18T15:45:02Z",
+  "generated_at": "2026-12-19T00:27:40Z",
   "as_of": "2026-12-12",
   "metrics": [
     {
       "id": "positivity_covid19",
       "label": "COVID-19 test positivity",
-      "value": 0.055,
+      "value": 0.059,
       "format": "pct",
       "decimals": 1,
       "headline": "COVID-19 positivity",
       "unit": "%",
-      "plain": "about 1 in 18 tests positive",
-      "wow": "up from 4.6% last week",
-      "insight": "about 1 in 18 tests positive \u00b7 up from 4.6% last week",
-      "week_ending": "2026-12-05",
+      "plain": "about 1 in 17 tests positive",
+      "wow": "up from 5.5% last week",
+      "insight": "about 1 in 17 tests positive \u00b7 up from 5.5% last week",
+      "week_ending": "2026-12-12",
       "source_table": "test_positivity",
-      "change_text": "4.6% the week ending 2026-11-28"
+      "change_text": "5.5% the week ending 2026-12-05"
     },
     {
       "id": "positivity_influenza",
       "label": "Influenza test positivity",
-      "value": 0.161,
+      "value": 0.15,
       "format": "pct",
       "decimals": 1,
       "headline": "Influenza positivity",
       "unit": "%",
-      "plain": "about 1 in 6 tests positive",
-      "wow": "down from 17.3% last week",
-      "insight": "about 1 in 6 tests positive \u00b7 down from 17.3% last week",
-      "week_ending": "2026-12-05",
+      "plain": "about 1 in 7 tests positive",
+      "wow": "down from 15.9% last week",
+      "insight": "about 1 in 7 tests positive \u00b7 down from 15.9% last week",
+      "week_ending": "2026-12-12",
       "source_table": "test_positivity",
-      "change_text": "17.3% the week ending 2026-11-28"
+      "change_text": "15.9% the week ending 2026-12-05"
     },
     {
       "id": "positivity_rsv",
       "label": "RSV test positivity",
-      "value": 0.029,
+      "value": 0.033,
       "format": "pct",
       "decimals": 1,
       "headline": "RSV positivity",
       "unit": "%",
-      "plain": "about 1 in 34 tests positive",
-      "wow": "up from 2.6% last week",
-      "insight": "about 1 in 34 tests positive \u00b7 up from 2.6% last week",
-      "week_ending": "2026-12-05",
+      "plain": "about 1 in 30 tests positive",
+      "wow": "up from 2.8% last week",
+      "insight": "about 1 in 30 tests positive \u00b7 up from 2.8% last week",
+      "week_ending": "2026-12-12",
       "source_table": "test_positivity",
-      "change_text": "2.6% the week ending 2026-11-28"
+      "change_text": "2.8% the week ending 2026-12-05"
     },
     {
       "id": "hosp_combined",
@@ -98,43 +98,43 @@
     {
       "id": "ari_very_low",
       "label": "States and territories at Very Low ARI activity",
-      "value": 1,
+      "value": 2,
       "headline": "ARI Very Low",
-      "week_ending": "2026-12-05",
+      "week_ending": "2026-12-12",
       "source_table": "ari_activity"
     },
     {
       "id": "ari_low",
       "label": "States and territories at Low ARI activity",
-      "value": 12,
+      "value": 14,
       "headline": "ARI Low",
-      "week_ending": "2026-12-05",
+      "week_ending": "2026-12-12",
       "source_table": "ari_activity"
     },
     {
       "id": "ari_moderate",
       "label": "States and territories at Moderate ARI activity",
-      "value": 35,
+      "value": 30,
       "headline": "ARI Moderate",
-      "week_ending": "2026-12-05",
+      "week_ending": "2026-12-12",
       "source_table": "ari_activity"
     },
     {
       "id": "ari_high",
       "label": "States and territories at High ARI activity",
-      "value": 3,
+      "value": 4,
       "headline": "ARI High",
-      "week_ending": "2026-12-05",
+      "week_ending": "2026-12-12",
       "source_table": "ari_activity"
     },
     {
       "id": "ari_high_risk_total",
       "label": "States and territories at High or Very High ARI activity",
-      "value": 3,
+      "value": 4,
       "headline": "High / Very High ARI",
-      "plain": "3 of 57 states/territories at High or Very High activity",
-      "insight": "3 of 57 states/territories at High or Very High activity",
-      "week_ending": "2026-12-05",
+      "plain": "4 of 57 states/territories at High or Very High activity",
+      "insight": "4 of 57 states/territories at High or Very High activity",
+      "week_ending": "2026-12-12",
       "source_table": "ari_activity"
     }
   ]
