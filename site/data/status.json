@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T23:51:59Z",
+  "generated_at": "2026-12-20T15:14:58Z",
   "run": {
-    "result": "failure",
-    "started_at": "2026-12-19T23:51:57Z",
-    "finished_at": "2026-12-19T23:51:59Z",
-    "url": "https://github.com/NeelVadlamudi/cdc-outbreak-dashboard/actions/runs/50555938319",
-    "commit": "8ac7b268dac27bb342f83490eec58be57b895c0d",
+    "result": "success",
+    "started_at": "2026-12-20T15:14:22Z",
+    "finished_at": "2026-12-20T15:14:58Z",
+    "url": "https://github.com/NeelVadlamudi/cdc-outbreak-dashboard/actions/runs/50642263945",
+    "commit": "785b54e439e6d695ecf8407586759b3eb64fb757",
     "steps": {
-      "refresh": "failure",
-      "release": "skipped",
+      "refresh": "success",
+      "release": "success",
       "backtest": "skipped",
       "dashboard": "success",
       "eval": "skipped"
@@ -36,33 +36,33 @@
         "table": "ari_activity",
         "dataset": null,
         "legacy": null,
-        "latest_week": null,
-        "age_days": null,
-        "stale": true
+        "latest_week": "2026-12-12",
+        "age_days": 8,
+        "stale": false
       },
       {
         "table": "hospitalization_rates",
         "dataset": null,
         "legacy": null,
-        "latest_week": null,
-        "age_days": null,
-        "stale": true
+        "latest_week": "2026-12-12",
+        "age_days": 8,
+        "stale": false
       },
       {
         "table": "test_positivity",
         "dataset": null,
         "legacy": null,
-        "latest_week": null,
-        "age_days": null,
-        "stale": true
+        "latest_week": "2026-12-12",
+        "age_days": 8,
+        "stale": false
       },
       {
         "table": "wastewater_sites",
         "dataset": "atcp-73re",
         "legacy": false,
-        "latest_week": null,
-        "age_days": null,
-        "stale": true
+        "latest_week": "2026-12-12",
+        "age_days": 8,
+        "stale": false
       },
       {
         "table": "wastewater_sites",
@@ -74,31 +74,5 @@
       }
     ]
   },
-  "alerts": [
-    {
-      "kind": "step_failed",
-      "title": "Nightly step failed: refresh",
-      "detail": "The refresh step finished with outcome 'failure'."
-    },
-    {
-      "kind": "stale",
-      "title": "Stale data: ari_activity",
-      "detail": "Latest week None is None days old (limit 14 days)."
-    },
-    {
-      "kind": "stale",
-      "title": "Stale data: hospitalization_rates",
-      "detail": "Latest week None is None days old (limit 14 days)."
-    },
-    {
-      "kind": "stale",
-      "title": "Stale data: test_positivity",
-      "detail": "Latest week None is None days old (limit 14 days)."
-    },
-    {
-      "kind": "stale",
-      "title": "Stale data: wastewater_sites (atcp-73re)",
-      "detail": "Latest week None is None days old (limit 14 days)."
-    }
-  ]
+  "alerts": []
 }
