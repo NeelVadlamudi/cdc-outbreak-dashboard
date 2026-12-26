@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-25T01:18:54Z",
+  "run_at": "2026-12-26T01:08:34Z",
   "target": "Weekly RESP-NET hospitalization rate, overall population, 1-4 weeks ahead",
   "mae_unit": "rate per 100,000",
   "n_origins": 12,
@@ -9,23 +9,23 @@
       "horizons": [
         {
           "h": 1,
-          "mae": 0.427,
-          "wmape": 0.328
+          "mae": 0.469,
+          "wmape": 0.339
         },
         {
           "h": 2,
-          "mae": 0.508,
-          "wmape": 0.367
+          "mae": 0.59,
+          "wmape": 0.387
         },
         {
           "h": 3,
-          "mae": 0.631,
-          "wmape": 0.42
+          "mae": 0.7,
+          "wmape": 0.428
         },
         {
           "h": 4,
-          "mae": 0.691,
-          "wmape": 0.446
+          "mae": 0.806,
+          "wmape": 0.467
         }
       ]
     },
@@ -34,23 +34,23 @@
       "horizons": [
         {
           "h": 1,
-          "mae": 0.185,
-          "wmape": 0.142
+          "mae": 0.169,
+          "wmape": 0.122
         },
         {
           "h": 2,
-          "mae": 0.287,
-          "wmape": 0.208
+          "mae": 0.256,
+          "wmape": 0.168
         },
         {
           "h": 3,
-          "mae": 0.334,
-          "wmape": 0.223
+          "mae": 0.319,
+          "wmape": 0.195
         },
         {
           "h": 4,
-          "mae": 0.433,
-          "wmape": 0.279
+          "mae": 0.399,
+          "wmape": 0.231
         }
       ]
     },
@@ -60,22 +60,22 @@
         {
           "h": 1,
           "mae": 0.1,
-          "wmape": 0.077
+          "wmape": 0.072
         },
         {
           "h": 2,
-          "mae": 0.167,
-          "wmape": 0.12
+          "mae": 0.225,
+          "wmape": 0.148
         },
         {
           "h": 3,
-          "mae": 0.283,
-          "wmape": 0.189
+          "mae": 0.333,
+          "wmape": 0.204
         },
         {
           "h": 4,
-          "mae": 0.333,
-          "wmape": 0.215
+          "mae": 0.425,
+          "wmape": 0.246
         }
       ]
     },
@@ -84,23 +84,23 @@
       "horizons": [
         {
           "h": 1,
-          "mae": 0.836,
-          "wmape": 0.482
+          "mae": 1.043,
+          "wmape": 0.472
         },
         {
           "h": 2,
-          "mae": 1.165,
-          "wmape": 0.54
+          "mae": 1.349,
+          "wmape": 0.498
         },
         {
           "h": 3,
-          "mae": 1.415,
-          "wmape": 0.539
+          "mae": 1.751,
+          "wmape": 0.56
         },
         {
           "h": 4,
-          "mae": 1.516,
-          "wmape": 0.523
+          "mae": 1.954,
+          "wmape": 0.566
         }
       ]
     },
@@ -109,23 +109,23 @@
       "horizons": [
         {
           "h": 1,
-          "mae": 0.353,
-          "wmape": 0.204
+          "mae": 0.356,
+          "wmape": 0.161
         },
         {
           "h": 2,
-          "mae": 0.871,
-          "wmape": 0.404
+          "mae": 0.913,
+          "wmape": 0.337
         },
         {
           "h": 3,
-          "mae": 1.475,
-          "wmape": 0.562
+          "mae": 1.605,
+          "wmape": 0.514
         },
         {
           "h": 4,
-          "mae": 1.917,
-          "wmape": 0.661
+          "mae": 2.15,
+          "wmape": 0.623
         }
       ]
     },
@@ -134,23 +134,23 @@
       "horizons": [
         {
           "h": 1,
-          "mae": 0.333,
-          "wmape": 0.192
+          "mae": 0.433,
+          "wmape": 0.196
         },
         {
           "h": 2,
-          "mae": 0.758,
-          "wmape": 0.351
+          "mae": 0.933,
+          "wmape": 0.345
         },
         {
           "h": 3,
-          "mae": 1.225,
-          "wmape": 0.467
+          "mae": 1.35,
+          "wmape": 0.432
         },
         {
           "h": 4,
-          "mae": 1.5,
-          "wmape": 0.517
+          "mae": 1.675,
+          "wmape": 0.486
         }
       ]
     },
@@ -159,23 +159,23 @@
       "horizons": [
         {
           "h": 1,
-          "mae": 0.107,
-          "wmape": 0.804
+          "mae": 0.142,
+          "wmape": 0.811
         },
         {
           "h": 2,
-          "mae": 0.163,
-          "wmape": 0.929
+          "mae": 0.205,
+          "wmape": 0.948
         },
         {
           "h": 3,
-          "mae": 0.198,
-          "wmape": 0.914
+          "mae": 0.257,
+          "wmape": 0.882
         },
         {
           "h": 4,
-          "mae": 0.246,
-          "wmape": 0.894
+          "mae": 0.317,
+          "wmape": 0.863
         }
       ]
     },
@@ -184,23 +184,23 @@
       "horizons": [
         {
           "h": 1,
-          "mae": 0.064,
-          "wmape": 0.477
+          "mae": 0.054,
+          "wmape": 0.307
         },
         {
           "h": 2,
-          "mae": 0.119,
-          "wmape": 0.682
+          "mae": 0.111,
+          "wmape": 0.512
         },
         {
           "h": 3,
           "mae": 0.16,
-          "wmape": 0.736
+          "wmape": 0.549
         },
         {
           "h": 4,
-          "mae": 0.186,
-          "wmape": 0.676
+          "mae": 0.155,
+          "wmape": 0.424
         }
       ]
     },
@@ -209,22 +209,22 @@
       "horizons": [
         {
           "h": 1,
-          "mae": 0.05,
-          "wmape": 0.375
+          "mae": 0.058,
+          "wmape": 0.333
         },
         {
           "h": 2,
-          "mae": 0.092,
-          "wmape": 0.524
+          "mae": 0.1,
+          "wmape": 0.462
         },
         {
           "h": 3,
-          "mae": 0.117,
-          "wmape": 0.538
+          "mae": 0.158,
+          "wmape": 0.543
         },
         {
           "h": 4,
-          "mae": 0.175,
+          "mae": 0.233,
           "wmape": 0.636
         }
       ]
@@ -234,23 +234,23 @@
       "horizons": [
         {
           "h": 1,
-          "mae": 1.147,
-          "wmape": 0.362
+          "mae": 1.201,
+          "wmape": 0.319
         },
         {
           "h": 2,
-          "mae": 1.345,
-          "wmape": 0.362
+          "mae": 1.364,
+          "wmape": 0.307
         },
         {
           "h": 3,
-          "mae": 1.531,
-          "wmape": 0.353
+          "mae": 1.675,
+          "wmape": 0.332
         },
         {
           "h": 4,
-          "mae": 2.253,
-          "wmape": 0.476
+          "mae": 2.398,
+          "wmape": 0.433
         }
       ]
     },
@@ -259,23 +259,23 @@
       "horizons": [
         {
           "h": 1,
-          "mae": 0.304,
-          "wmape": 0.096
+          "mae": 0.3,
+          "wmape": 0.08
         },
         {
           "h": 2,
-          "mae": 0.728,
-          "wmape": 0.196
+          "mae": 0.733,
+          "wmape": 0.165
         },
         {
           "h": 3,
-          "mae": 1.206,
-          "wmape": 0.278
+          "mae": 1.312,
+          "wmape": 0.26
         },
         {
           "h": 4,
-          "mae": 1.935,
-          "wmape": 0.409
+          "mae": 2.311,
+          "wmape": 0.417
         }
       ]
     },
@@ -284,34 +284,34 @@
       "horizons": [
         {
           "h": 1,
-          "mae": 0.45,
-          "wmape": 0.142
+          "mae": 0.558,
+          "wmape": 0.148
         },
         {
           "h": 2,
-          "mae": 1.0,
-          "wmape": 0.269
+          "mae": 1.242,
+          "wmape": 0.279
         },
         {
           "h": 3,
-          "mae": 1.625,
-          "wmape": 0.374
+          "mae": 1.842,
+          "wmape": 0.365
         },
         {
           "h": 4,
-          "mae": 2.017,
-          "wmape": 0.426
+          "mae": 2.333,
+          "wmape": 0.421
         }
       ]
     }
   ],
   "notes": [
     "LSTM on COVID-NET does not beat last week's value at any horizon.",
-    "XGBoost on COVID-NET does not beat last week's value at any horizon.",
+    "XGBoost on COVID-NET beats last week's value only at h3, h4.",
     "LSTM on FluSurv-NET does not beat last week's value at any horizon.",
-    "XGBoost on FluSurv-NET does not beat last week's value at any horizon.",
+    "XGBoost on FluSurv-NET beats last week's value only at h1, h2.",
     "LSTM on RSV-NET does not beat last week's value at any horizon.",
-    "XGBoost on RSV-NET does not beat last week's value at any horizon.",
+    "XGBoost on RSV-NET beats last week's value only at h1, h4.",
     "LSTM on Combined beats last week's value only at h3.",
     "XGBoost on Combined beats last week's value at every horizon."
   ]

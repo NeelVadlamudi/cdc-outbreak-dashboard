@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:32:53Z",
+  "generated_at": "2026-12-26T01:08:35Z",
   "as_of": "2026-12-19",
   "metrics": [
     {
@@ -98,17 +98,17 @@
     {
       "id": "ari_very_low",
       "label": "States and territories at Very Low ARI activity",
-      "value": 2,
+      "value": 1,
       "headline": "ARI Very Low",
-      "week_ending": "2026-12-12",
+      "week_ending": "2026-12-19",
       "source_table": "ari_activity"
     },
     {
       "id": "ari_low",
       "label": "States and territories at Low ARI activity",
-      "value": 14,
+      "value": 6,
       "headline": "ARI Low",
-      "week_ending": "2026-12-12",
+      "week_ending": "2026-12-19",
       "source_table": "ari_activity"
     },
     {
@@ -116,25 +116,33 @@
       "label": "States and territories at Moderate ARI activity",
       "value": 30,
       "headline": "ARI Moderate",
-      "week_ending": "2026-12-12",
+      "week_ending": "2026-12-19",
       "source_table": "ari_activity"
     },
     {
       "id": "ari_high",
       "label": "States and territories at High ARI activity",
-      "value": 4,
+      "value": 12,
       "headline": "ARI High",
-      "week_ending": "2026-12-12",
+      "week_ending": "2026-12-19",
+      "source_table": "ari_activity"
+    },
+    {
+      "id": "ari_very_high",
+      "label": "States and territories at Very High ARI activity",
+      "value": 1,
+      "headline": "ARI Very High",
+      "week_ending": "2026-12-19",
       "source_table": "ari_activity"
     },
     {
       "id": "ari_high_risk_total",
       "label": "States and territories at High or Very High ARI activity",
-      "value": 4,
+      "value": 13,
       "headline": "High / Very High ARI",
-      "plain": "4 of 57 states/territories at High or Very High activity",
-      "insight": "4 of 57 states/territories at High or Very High activity",
-      "week_ending": "2026-12-12",
+      "plain": "13 of 57 states/territories at High or Very High activity",
+      "insight": "13 of 57 states/territories at High or Very High activity",
+      "week_ending": "2026-12-19",
       "source_table": "ari_activity"
     }
   ]
