@@ -1,55 +1,20 @@
 {
-  "generated_at": "2026-12-26T01:09:48Z",
+  "generated_at": "2026-12-26T15:41:28Z",
   "run": {
     "result": "success",
-    "started_at": "2026-12-26T01:07:44Z",
-    "finished_at": "2026-12-26T01:09:48Z",
-    "url": "https://github.com/NeelVadlamudi/cdc-outbreak-dashboard/actions/runs/51875177151",
-    "commit": "0c2a2631a8f60a8180372a0f4d14e762256291a9",
+    "started_at": "2026-12-26T15:41:05Z",
+    "finished_at": "2026-12-26T15:41:28Z",
+    "url": "https://github.com/NeelVadlamudi/cdc-outbreak-dashboard/actions/runs/51969598827",
+    "commit": "49e6d6809b55570b0b8101458571740c4b1cc9a2",
     "steps": {
       "refresh": "success",
       "release": "success",
-      "backtest": "success",
+      "backtest": "skipped",
       "dashboard": "success",
-      "eval": "success"
+      "eval": "skipped"
     }
   },
-  "eval": {
-    "model": "gemini-3.5-flash-lite",
-    "date": "2026-12-26",
-    "question_set": "cdc-q60-v1",
-    "summary": {
-      "question_set": "cdc-q60-v1",
-      "questions": 60,
-      "numeric_accuracy": 97.9,
-      "tool_choice": 100.0,
-      "correct_refusals": 100.0,
-      "false_refusals": 2.1,
-      "grounded_answers": 100.0,
-      "median_s": 1.02,
-      "p95_s": 1.41,
-      "median_input_tokens": null,
-      "median_output_tokens": null
-    },
-    "baseline": {
-      "date": "2026-10-20",
-      "model": "gemini-3.5-flash-lite",
-      "summary": {
-        "question_set": "cdc-q60-v1",
-        "questions": 60,
-        "numeric_accuracy": 91.7,
-        "tool_choice": 100.0,
-        "correct_refusals": 75.0,
-        "false_refusals": 6.2,
-        "grounded_answers": 100.0,
-        "median_s": 1.8,
-        "p95_s": 2.48,
-        "median_input_tokens": null,
-        "median_output_tokens": null
-      }
-    },
-    "drops": []
-  },
+  "eval": null,
   "backtest": {
     "run_at": "2026-12-26T01:08:34Z",
     "data_through": "2026-12-19",
