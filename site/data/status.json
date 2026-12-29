@@ -1,22 +1,57 @@
 {
-  "generated_at": "2026-12-28T20:00:10Z",
+  "generated_at": "2026-12-29T03:43:53Z",
   "run": {
     "result": "alert",
-    "started_at": "2026-12-28T19:59:38Z",
-    "finished_at": "2026-12-28T20:00:10Z",
-    "url": "https://github.com/NeelVadlamudi/cdc-outbreak-dashboard/actions/runs/52373926232",
-    "commit": "4539640ab14ec8b0a10c379f49baf92bedcb7408",
+    "started_at": "2026-12-29T03:41:50Z",
+    "finished_at": "2026-12-29T03:43:53Z",
+    "url": "https://github.com/NeelVadlamudi/cdc-outbreak-dashboard/actions/runs/52442801184",
+    "commit": "ffbd0f4896dc11df1d16f377450b55fb3e5c1aba",
     "steps": {
       "refresh": "success",
       "release": "success",
-      "backtest": "skipped",
+      "backtest": "success",
       "dashboard": "success",
-      "eval": "skipped"
+      "eval": "success"
     }
   },
-  "eval": null,
+  "eval": {
+    "model": "gemini-3.5-flash-lite",
+    "date": "2026-12-29",
+    "question_set": "cdc-q60-v1",
+    "summary": {
+      "question_set": "cdc-q60-v1",
+      "questions": 60,
+      "numeric_accuracy": 91.7,
+      "tool_choice": 100.0,
+      "correct_refusals": 91.7,
+      "false_refusals": 8.3,
+      "grounded_answers": 100.0,
+      "median_s": 1.2,
+      "p95_s": 1.4,
+      "median_input_tokens": null,
+      "median_output_tokens": null
+    },
+    "baseline": {
+      "date": "2026-10-20",
+      "model": "gemini-3.5-flash-lite",
+      "summary": {
+        "question_set": "cdc-q60-v1",
+        "questions": 60,
+        "numeric_accuracy": 91.7,
+        "tool_choice": 100.0,
+        "correct_refusals": 75.0,
+        "false_refusals": 6.2,
+        "grounded_answers": 100.0,
+        "median_s": 1.8,
+        "p95_s": 2.48,
+        "median_input_tokens": null,
+        "median_output_tokens": null
+      }
+    },
+    "drops": []
+  },
   "backtest": {
-    "run_at": "2026-12-28T01:01:56Z",
+    "run_at": "2026-12-29T03:42:30Z",
     "data_through": "2026-12-19",
     "notes": [
       "LSTM on COVID-NET does not beat last week's value at any horizon.",
@@ -37,7 +72,7 @@
         "dataset": null,
         "legacy": null,
         "latest_week": "2026-12-19",
-        "age_days": 9,
+        "age_days": 10,
         "stale": false
       },
       {
@@ -45,7 +80,7 @@
         "dataset": null,
         "legacy": null,
         "latest_week": "2026-12-19",
-        "age_days": 9,
+        "age_days": 10,
         "stale": false
       },
       {
@@ -53,7 +88,7 @@
         "dataset": null,
         "legacy": null,
         "latest_week": "2026-12-12",
-        "age_days": 16,
+        "age_days": 17,
         "stale": true
       },
       {
@@ -61,7 +96,7 @@
         "dataset": "atcp-73re",
         "legacy": false,
         "latest_week": "2026-12-12",
-        "age_days": 16,
+        "age_days": 17,
         "stale": true
       },
       {
@@ -78,12 +113,12 @@
     {
       "kind": "stale",
       "title": "Stale data: test_positivity",
-      "detail": "Latest week 2026-12-12 is 16 days old (limit 14 days)."
+      "detail": "Latest week 2026-12-12 is 17 days old (limit 14 days)."
     },
     {
       "kind": "stale",
       "title": "Stale data: wastewater_sites (atcp-73re)",
-      "detail": "Latest week 2026-12-12 is 16 days old (limit 14 days)."
+      "detail": "Latest week 2026-12-12 is 17 days old (limit 14 days)."
     }
   ]
 }
